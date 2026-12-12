@@ -1,0 +1,6 @@
+preview/
+drafts/
+*draft*
+!tools/*.py
+.DS_Store
+__pycache__/

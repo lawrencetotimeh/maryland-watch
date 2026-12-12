@@ -1,0 +1,36 @@
+---
+title: "About and rules"
+path: "/pg-county/about/"
+---
+
+# About Maryland Watch
+
+Maryland Watch is an independent, volunteer project. It is not a government site and has no tie to any government office.
+
+We track public money and the paperwork behind it. PG County Watch is our first county.
+
+## How we label what we say
+
+- **Verified:** it comes from a government record, and we link the record.
+- **News:** a news report. We treat it as a lead, not proof.
+- **Our math:** we added or compared numbers from records. We show the math.
+- **In their words:** what an official said, quoted and linked to the meeting video or the document.
+
+## Our rules
+
+- Questions, not accusations. We don't call anyone corrupt or criminal unless a court, prosecutor, auditor or ethics board has found it.
+- Where nobody has been charged, we say so.
+- Every gap shows who can close it and their side, including the date we asked.
+- A gap closes only when the paperwork is in hand.
+- We don't publish private people's names from court files, campaign donor lists or payment records.
+- We don't endorse candidates.
+
+## Your privacy
+
+- We never publish a Gap Closer's name or contact information without their OK.
+- We keep only what we need to run the missions.
+- We will not hand over your information voluntarily. We can't promise to stop a court order.
+
+## Contact
+
+MarylandWatch@proton.me. Found a mistake? See Corrections.
