@@ -192,17 +192,18 @@ class Site:
             subj = re.match(r"Subject:\s*(.*)\n+", text)
             subject, letter_body = (subj[1], text[subj.end():]) if subj else ("Public Information Act request", text)
             pid = f"{m['slug']}-r{n}-{k}"
-            mailto = "mailto:" + (email[0] if email else "") + "?subject=" + _q(subject) + "&body=" + _q(letter_body)
+            bcc = self.site.get("contact", "MarylandWatch@proton.me")
+            mailto = "mailto:" + (email[0] if email else "") + "?bcc=" + _q(bcc) + "&subject=" + _q(subject) + "&body=" + _q(letter_body)
             tabs.append(f'<button role="tab" id="{pid}-tab" aria-controls="{pid}" aria-selected="{str(i==0).lower()}">{k}</button>')
             panels.append(f"""<div role="tabpanel" id="{pid}" aria-labelledby="{pid}-tab">
 <h4 class="eyebrow">Letter {k}</h4><pre class="letter" id="{pid}-text">Subject: {E(subject)}
 
 {E(letter_body)}</pre>
 <div class="btn-row no-print"><button class="btn" type="button" data-copy="{pid}-text">Copy letter</button><span class="copied" aria-live="polite"></span>
-<a class="btn" href="{E(mailto)}">Open in email</a></div></div>""")
+<a class="btn" href="{E(mailto)}">Open in email (BCCs Maryland Watch)</a></div></div>""")
         return f"""<section class="request" data-letters><h3>{E(req['title'])}</h3>
 <div class="sendto">{intro}</div>
-<p>Send the version that matches the letter in your welcome email.</p>
+<p>Send the version that matches the letter in your welcome email. <strong>BCC {E(self.site.get("contact","MarylandWatch@proton.me"))} every time.</strong> The "Open in email" button adds it for you. If you copy the letter, add the BCC yourself.</p>
 <div class="tabs" role="tablist" aria-label="Letter versions" hidden>{''.join(tabs)}</div>
 {''.join(panels)}</section>"""
 
@@ -269,7 +270,7 @@ class Site:
 <h2 id="help">How to help on this mission</h2>
 <div class="box">{md(m.get('steps',''))}</div>
 {reqs}
-<section class="request"><h3>Day 31: follow-up letter if you get no answer</h3><pre class="letter">{E(follow)}</pre></section>
+<section class="request"><h3>Day 31: follow-up letter if you get no answer</h3><p>Reply to your original email so the agency sees the first request, and BCC {E(self.site.get("contact","MarylandWatch@proton.me"))}.</p><pre class="letter">{E(follow)}</pre></section>
 {self.join_band('Take this mission')}"""
         self.write(m["path"], self.layout(m["path"], m["short_name"], body, m.get("last_checked"), m["title"]))
 
