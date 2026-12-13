@@ -7,9 +7,17 @@ path: "/pg-county/join/"
 
 Help track how public money in Prince George's County is spent. We give you the records requests, contacts and steps. You send them and share what comes back.
 
-## Your right to ask
+## Why you send it in your own name
 
-Maryland's Public Information Act (General Provisions Article §§ 4-101 to 4-601) gives every person the right to see state and local government records. You don't have to explain why you want them.
+Maryland's Public Information Act (General Provisions Article §§ 4-101 to 4-601) gives every person the right to ask for state and local government records. You don't have to say why.
+
+When you send the request yourself, you're the one who can follow up. If a request is ignored, overcharged or denied, you can ask Maryland's Public Access Ombudsman for help.
+
+**What's the Ombudsman?** A free state office that helps settle records disputes between residents and government offices. It works by mediation: it can't force an office to hand over records, but it often gets a stuck request moving. You don't need a lawyer. Phone 410-576-6560, or visit [piaombuds.maryland.gov](https://piaombuds.maryland.gov/).
+
+Five residents asking for the same records shows real public interest. One account asking does not.
+
+Your request, and your name on it, may become public. On our site, you choose how you're credited: full name, initials, or no name.
 
 ## How it works
 
@@ -17,7 +25,7 @@ Maryland's Public Information Act (General Provisions Article §§ 4-101 to 4-60
 2. **Get your letter.** We email you to confirm the mission is yours and give you your letter: A, B, C, D or E. Up to 5 people work each mission. Wait for this email before you send anything.
 3. **Send your requests and BCC us.** Send your version of each records request in your own name. Put MarylandWatch@proton.me in the BCC line every time. That's how we confirm it went out and the day the 30-day clock started. The "Open in email" button on each mission page adds the BCC for you.
 4. **Day 10.** Forward us any delay notice. If nothing came, tell us.
-5. **Day 31.** No answer? Send the follow-up letter, and BCC us.
+5. **Day 31.** No answer? Send the follow-up letter, and BCC us. Still nothing by day 45? Contact the Ombudsman, and BCC us on that too.
 6. **Send us what comes back.** Forward every reply and file exactly as you got it.
 7. **We check it and update the page,** with the date.
 
@@ -28,6 +36,7 @@ Maryland's Public Information Act (General Provisions Article §§ 4-101 to 4-60
 - Your request goes out in your own name and may become a public record.
 - You can reword the letters. Keep the list of records and the law line.
 - BCC MarylandWatch@proton.me on every letter you send.
+- If an office quotes a fee over $50 or denies the fee waiver, don't pay. Forward it to us the same day, and reply before the date in their letter so the request stays open.
 - You can post what you get. Please also forward it to MarylandWatch@proton.me so we can check it and update the record.
 - Maryland Watch doesn't endorse candidates.
 

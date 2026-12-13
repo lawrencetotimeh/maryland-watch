@@ -161,7 +161,11 @@ class Site:
         if self.missions:
             cards = '<h2>Open missions</h2><ul class="cards">' + "".join(self.card(m) for m in self.missions) + "</ul>"
         else:
-            cards = '<h2>Open missions</h2><p class="lead">The first missions go up as soon as each one is checked line by line. Join now and we will email you when yours opens.</p>'
+            cards = ('<h2>First missions: coming soon</h2>'
+                     '<p class="lead">We are checking the first 5 missions line by line before they go up. '
+                     'Each one is a grant where the public paperwork is missing.</p>'
+                     '<p>Sign up now. When your mission opens, we email you your letter (A to E) and a step-by-step PDF within 2 days.</p>'
+                     f'<p class="btn-row"><a class="btn btn-primary" href="{E(self.site["join_url"])}">Become a Gap Closer</a></p>')
         body = re.sub(r"<!-- MISSION CARDS.*?-->", cards, body, flags=re.S)
         body = re.sub(r"<!-- JOIN BUTTON.*?-->", self.join_band(), body, flags=re.S)
         self.write("/pg-county/", self.layout("/pg-county/", "Where did the money go?", body))

@@ -5,9 +5,13 @@ path: "/pg-county/"
 
 # Where did Prince George's County's money go?
 
-We follow public money in Prince George's County and show you the paperwork. When the paperwork is missing, we call it a gap and ask the people who can close it.
+This is your tax money. Prince George's County gives out millions in grants each year. For some of it, the public paperwork is missing.
 
-Questions, not accusations. Every number links to the record it came from.
+We find those gaps. Volunteers like you ask for the records, in your own name, under Maryland law. Questions, not accusations. Every number links to the record it came from.
+
+Our job is public oversight. We help the County Council, the County Executive and county agencies strengthen how public money is awarded, tracked and reported. We do it by asking for the records and sharing what we find.
+
+<p class="btn-row"><a class="btn btn-primary" href="/pg-county/join/">How it works (5 minutes)</a></p>
 
 <!-- MISSION CARDS: the 5 missions, built from content/missions/*.json, sorted by days open (oldest first). Each card: title, dollars with its label, days open, who can close it, status. -->
 

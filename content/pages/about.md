@@ -7,6 +7,8 @@ path: "/pg-county/about/"
 
 Maryland Watch is an independent, volunteer project. It is not a government site and has no tie to any government office.
 
+Our job is public oversight. We help the County Council, the County Executive and county agencies strengthen how public money is awarded, tracked and reported. We do it by asking for the records and sharing what we find.
+
 We track public money and the paperwork behind it. PG County Watch is our first county.
 
 ## How we label what we say
