@@ -1,0 +1,191 @@
+{
+  "id": "gap-014",
+  "title": "Adullam Church got $3 million in county money in FY2026. No grant agreements or reports are posted, and churches file no public tax return.",
+  "county": "pg-county",
+  "what_is_missing": "In FY2026 the county paid The Adullam Church $3,025,000: $2.5 million in MGM local impact money under plan CR-019-2026, plus $525,000 in Council community action, discretionary and supply payments. The plans hold $6.6 million more through FY2028. Churches do not file public tax returns, so the grant agreements and reports are the only way the public can see how this money is spent. We found none posted. What did the money pay for, and who checks the results? One more question: why did the Council office pay a church $15,000 for 'other operating supplies'?",
+  "open_since": "2025-07-01",
+  "who_can_close": [
+    {
+      "slug": "county-executive",
+      "name": "Prince George's County Executive"
+    },
+    {
+      "slug": "local-development-council",
+      "name": "Local Development Council"
+    },
+    {
+      "slug": "county-council",
+      "name": "Prince George's County Council"
+    }
+  ],
+  "legal_power": "Local impact plans CR-019-2026 ($2,500,000 a year, FY2026 to FY2028) and CR-060-2026 ($1,600,000); State Government Article 9-1A-31; Council grant rules",
+  "fix": "Post the grant agreements, scopes of work and reports for every Adullam payment",
+  "their_side": "No response yet; not asked",
+  "dollars": 3025000,
+  "dollars_label": "verified",
+  "status": "open",
+  "last_checked": "2026-12-13",
+  "watch": "",
+  "benefit_ledger": {
+    "people_get": "unknown; mission task",
+    "county_gets": "unknown; mission task",
+    "org_gets": "FY2026: $2,500,000 LDC, $350,000 community action, $160,000 discretionary, $15,000 supplies",
+    "who_pays": "MGM local impact money and county taxpayers"
+  },
+  "short_name": "Adullam Church awards",
+  "slug": "adullam",
+  "path": "/pg-county/missions/adullam/",
+  "public": true,
+  "their_side_status": "not-asked",
+  "nobody_charged": true,
+  "steps": "**Step 1. Take the mission.** Sign up (the Join button) and pick this mission. We email you to confirm the mission is yours and give you your letter: A, B, C, D or E. Don't send anything until that email arrives, so two people don't send the same version.\n\n**Step 2. Read (10 minutes).** Read \"What we already checked\" and \"What would close this gap.\" Don't redo work that's already done.\n\n**Step 3. Send YOUR version of every records request, in the order listed.** Use the version marked with your letter. Fill in the [brackets]. You can change the wording, but keep the list of records and the law line. **BCC MarylandWatch@proton.me on every email you send.** That's how we confirm it went out and the date the 30-day clock started. The \"Open in email\" button adds the BCC for you. If you copy the letter instead, add the BCC yourself. If you file through the county's online portal instead of email, forward us the confirmation email. Save any confirmation or tracking number.\n\n**If they quote a fee over $50 or deny the fee waiver: don't pay.** Forward the fee letter to MarylandWatch@proton.me the same day. We'll help you narrow the request or appeal the fee before the payment date in their letter. Never let a request close because of a fee: reply before their deadline, even if it's only to say you're narrowing it.\n\n**Step 4. If we ask you: send the request for comment.** The first Gap Closer whose records requests reach us by BCC gets the request for comment from us by email. Only that one person sends it, so no one gets flooded. Send it from your email as written, and BCC MarylandWatch@proton.me. If you can't send it within 5 days, tell us and it passes to the next person.\n\n**Step 5. Day 10 (working days): check for a delay notice.** Forward anything you got to MarylandWatch@proton.me. If nothing came, tell us that too.\n\n**Step 6. Day 30: the answer is due.** No answer? On day 31 send the follow-up letter below, and BCC us. No answer by day 45? Contact Maryland's Public Access Ombudsman (free), and BCC us on that too.\n\n**Step 7. Send us everything that comes back.** Forward every reply and attachment to MarylandWatch@proton.me exactly as you got it. Don't edit or crop anything. Tell us which \"What would close this gap\" item it answers. We check it, compare it with the other senders' results, and mark your step Done.\n\n**Ground rules.** Your request goes out in your own name and may become public. Use your version of the template, and BCC MarylandWatch@proton.me on everything you send. You can change the wording, but keep the list of records and the law line. Keep it to questions. Contact public offices and public servants, and people or groups that received public money or handle public assets, at their work or business address. Never contact anyone at home. This is public work: you can post what you get. Please also send a copy to MarylandWatch@proton.me so we can check it and update the record.",
+  "checked": [
+    "County FY2026: $2,500,000 local impact; $350,000 community action; $160,000 discretionary; $15,000 supplies (county Spending Information)",
+    "CR-019-2026 (adopted Apr. 14, 2026) lists the Church of Adullam at $2,500,000 a year for FY2026 to FY2028. The FY2026 local impact payment matches it.",
+    "CR-060-2026 (adopted June 29, 2026) adds $1,600,000",
+    "IRS recognition Feb 2025 (EIN 93-4754101); churches file no Form 990",
+    "No news; no related court cases"
+  ],
+  "missing": [
+    "Grant agreements, scopes of work and reports for every payment",
+    "Award records for the $350,000 community action and $160,000 discretionary grants (not yet checked against the Council's district award lists)"
+  ],
+  "would_close": [
+    "Grant agreements, scopes and reports matching every payment, posted or released"
+  ],
+  "watch_items": [],
+  "requests": [
+    {
+      "title": "Request 1: Award files",
+      "intro": "- Send to: County Executive Custodian of Records, mpia-law@co.pg.md.us, 1301 McCormick Drive, Suite 4000, Largo, MD 20774; copy to Joseph Hamlin, Custodian of Records, County Council / Legislative Branch, jrhamlin@co.pg.md.us, 1301 McCormick Drive, 2nd Floor, Largo, MD 20774 (301-952-5279)\n- Also copy (CC): CouncilMPIARequests@co.pg.md.us (the Council's records request inbox)\n- How: Email, or the county portal http://www.mypgc.us/mpia (save the confirmation number)\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: Adullam Church awards\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. Award letters, agreements, applications and reports for every payment to The Adullam Church MD (Church of Adullam) in FY2026, including $2,500,000 in local development council funds, $350,000 community action grant, and $160,000 discretionary grant.\n2. Records identifying which plan or resolution authorized each payment.\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: Adullam Church awards\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. Records identifying which plan or resolution authorized each payment.\n2. Award letters, agreements, applications and reports for every payment to The Adullam Church MD (Church of Adullam) in FY2026, including $2,500,000 in local development council funds, $350,000 community action grant, and $160,000 discretionary grant.\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request | Adullam Church awards\n\nGood day,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following. I am asking for copies of the following:\n\n1. Records identifying which plan or resolution authorized each payment.\n2. Award letters, agreements, applications and reports for every payment to The Adullam Church MD (Church of Adullam) in FY2026, including $2,500,000 in local development council funds, $350,000 community action grant, and $160,000 discretionary grant.\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Request for public records about Adullam Church awards\n\nTo the records custodian,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I am requesting the public records listed below:\n\n1. Records identifying which plan or resolution authorized each payment.\n2. Award letters, agreements, applications and reports for every payment to The Adullam Church MD (Church of Adullam) in FY2026, including $2,500,000 in local development council funds, $350,000 community action grant, and $160,000 discretionary grant.\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Records request (Maryland PIA): Adullam Church awards\n\nDear Records Officer,\n\nI request copies of these records under the Maryland Public Information Act, General Provisions Article Section 4-101 and following:\n\n1. Award letters, agreements, applications and reports for every payment to The Adullam Church MD (Church of Adullam) in FY2026, including $2,500,000 in local development council funds, $350,000 community action grant, and $160,000 discretionary grant.\n2. Records identifying which plan or resolution authorized each payment.\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred. If it is easier, please send records on a rolling basis as they become available.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    },
+    {
+      "title": "Request 2: Who approved and signed each payment",
+      "intro": "- Send to: Tia Screen, Finance Custodian, mpia-finance@co.pg.md.us, 1301 McCormick Drive, Suite 1100, Largo, MD 20774 (301-952-2540); copy to County Executive Custodian of Records, mpia-law@co.pg.md.us, 1301 McCormick Drive, Suite 4000, Largo, MD 20774; and Joseph Hamlin, Custodian of Records, County Council / Legislative Branch, jrhamlin@co.pg.md.us (Council grants are paid through the Council grants office)\n- How: Email, or the county portal http://www.mypgc.us/mpia (save the confirmation number)\n- Why: Council votes show who approved the plan. These records show who actually released the money. No public record names them today.\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: who approved Adullam Church payments\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. The payment request, voucher, or disbursement record for each payment to The Adullam Church MD (Church of Adullam), showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n2. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n3. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n4. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: approval and signature records for Adullam Church payments\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n2. The payment request, voucher, or disbursement record for each payment to The Adullam Church MD (Church of Adullam), showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n3. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n4. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request: payment authorization records, Adullam Church payments\n\nGood afternoon,\n\nAs a Maryland resident, I am requesting the following records under the Maryland Public Information Act (General Provisions Article Section 4-101 and following):\n\n1. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n2. The payment request, voucher, or disbursement record for each payment to The Adullam Church MD (Church of Adullam), showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n3. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n4. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Records request under the Maryland PIA: Adullam Church payments sign-offs\n\nDear Records Custodian,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following, for copies of these records:\n\n1. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n2. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n3. The payment request, voucher, or disbursement record for each payment to The Adullam Church MD (Church of Adullam), showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n4. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Request for public records: approvals behind Adullam Church payments\n\nGreetings,\n\nUnder the Maryland Public Information Act (General Provisions Article Section 4-101 and following), I ask for copies of the following public records:\n\n1. The payment request, voucher, or disbursement record for each payment to The Adullam Church MD (Church of Adullam), showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n2. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n3. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n4. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    }
+  ],
+  "follow_up": "```\nSubject: Follow-up: Public Information Act request sent [date]\n\nDear Custodian of Records,\n\nOn [date] I sent a Maryland Public Information Act request for [short description] (copy below). More than 30 days have passed and I have not received the records or a written explanation. Under General Provisions Article Section 4-203, please send the records or tell me in writing when they will be provided and why. Thank you.\n\n[Your full name]  [Email]  [Phone]\n```",
+  "sources": [
+    {
+      "title": "CR-019-2026: Local Impact Grant multiyear plan, FY2026 to FY2028 (adopted Apr. 14, 2026)",
+      "publisher": "Prince George's County Council (Legistar)",
+      "date": "2026-04-14",
+      "url": "https://princegeorgescountymd.legistar.com/LegislationDetail.aspx?ID=7951866&GUID=894275D9-EF30-45C1-A508-ED7D2E8127F9",
+      "label": "verified",
+      "note": "Legistar record checked Dec 12, 2026: adopted.",
+      "id": "cr019-2026",
+      "saved_copy": "/pg-county/documents/CR-019-2026-Attachment-A-DR-2.pdf",
+      "bytes": 116123
+    },
+    {
+      "title": "County Spending Information, FY2026",
+      "publisher": "Prince George's County open data",
+      "url": "https://data.princegeorgescountymd.gov/d/axtq-y5nt",
+      "label": "verified",
+      "note": "Payments by payee. No payment dates.",
+      "id": "county-spending-fy2026"
+    },
+    {
+      "title": "CR-060-2026, Attachment A (DR-2): final award list",
+      "publisher": "Prince George's County Council (Legistar)",
+      "date": "2026-06-09",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/485922a2-9a71-448e-8dbe-c4ecf902d09c.pdf",
+      "label": "verified",
+      "id": "cr060-attachment-a",
+      "saved_copy": "/pg-county/documents/CR-060-2026-Attachment-A-DR-2.pdf",
+      "bytes": 63138
+    },
+    {
+      "id": "irs-teos-adullam",
+      "title": "IRS Tax Exempt Organization Search, EIN 93-4754101",
+      "publisher": "IRS",
+      "url": "https://apps.irs.gov/app/eos/",
+      "label": "verified",
+      "note": "Churches do not file Form 990."
+    }
+  ],
+  "related": [],
+  "impact": {
+    "affects": [
+      "People who live near MGM National Harbor, who local impact money is meant to serve.",
+      "Other groups that applied for, or could have applied for, the same money.",
+      "County taxpayers."
+    ],
+    "at_stake": [
+      {
+        "amount": 3025000,
+        "label": "verified",
+        "what": "Paid in FY2026. Churches don't file a public tax return, so no grant agreement, scope or report means no public record of how it was spent."
+      },
+      {
+        "amount": 6600000,
+        "label": "our-math",
+        "what": "More awarded in plans and not yet shown as paid: $2,500,000 a year for FY2027 and FY2028 in CR-019-2026, plus $1,600,000 in CR-060-2026."
+      }
+    ],
+    "recover": [
+      {
+        "who": "County Executive (local impact money)",
+        "how": "Under each local impact grant agreement, if the money wasn't spent on the approved purpose or is unspent. Unpaid future amounts can be held until the records are posted."
+      },
+      {
+        "who": "County Council (community action and discretionary grants)",
+        "how": "Under the grant agreements, if the money wasn't spent on the approved purpose."
+      }
+    ],
+    "before_recovery": "The grant agreements, scopes of work and reports for every Adullam payment.",
+    "note_all": "Nothing here says anyone owes money. It shows what is at stake if the paperwork never comes, and who has the power to ask for money back if the records show it wasn't spent as agreed."
+  },
+  "timeline": [
+    {
+      "date": "FY2026",
+      "text": "The county pays Adullam $3,025,000: $2,500,000 in local impact money (matching CR-019-2026), $350,000 community action, $160,000 discretionary and $15,000 for supplies.",
+      "source": "county-spending-fy2026",
+      "label": "verified"
+    },
+    {
+      "date": "2026-06-29",
+      "text": "The Council adopts CR-060-2026, which awards the Church of Adullam $1,600,000 more.",
+      "source": "cr060-attachment-a",
+      "label": "verified"
+    },
+    {
+      "date": "2026-04-14",
+      "text": "The Council adopts CR-019-2026, a local impact plan that lists the Church of Adullam at $2,500,000 a year for FY2026 to FY2028.",
+      "source": "cr019-2026",
+      "label": "verified"
+    },
+    {
+      "date": "2026-03-24",
+      "text": "The Council, sitting as the Committee of the Whole, amends CR-019-2026. As introduced, the plan listed Church of Adullam at $500,000 a year. The adopted version lists $2,500,000 a year.",
+      "source": "cr019-2026",
+      "label": "verified"
+    },
+    {
+      "date": "2025-02",
+      "text": "The IRS recognizes The Adullam Church as tax exempt.",
+      "source": "irs-teos-adullam",
+      "label": "verified"
+    },
+    {
+      "date": "2023-06-01",
+      "text": "The Adullam Church, Inc. is formed in Maryland as a religious corporation (state business record D24046336).",
+      "source": "sdat-search",
+      "label": "verified"
+    }
+  ]
+}

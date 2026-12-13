@@ -1,0 +1,253 @@
+{
+  "id": "gap-013",
+  "title": "Second District CDC got $8.3 million in MGM local impact money in two years. No agreements, reports or fund rules are posted.",
+  "county": "pg-county",
+  "what_is_missing": "Second District CDC has no employees and is run by a board of AME church leaders (2024 tax return). The county paid it $8.3 million in MGM local impact money in FY2025 and FY2026. The plans post the amounts, but not the grant agreements, scopes of work or reports. FY2026 payments were $800,000 more than the newest plan lists. Its 2024 tax return shows it runs a Community Assistance Fund for District 8 residents, but no rules for who gets help are posted. That return covers only the first $440,000, and it counts the county money as private contributions. Who decides who gets help, and what did the $8.3 million pay for?",
+  "open_since": "2024-07-01",
+  "who_can_close": [
+    {
+      "slug": "county-executive",
+      "name": "Prince George's County Executive"
+    },
+    {
+      "slug": "local-development-council",
+      "name": "Local Development Council"
+    },
+    {
+      "slug": "county-council",
+      "name": "Prince George's County Council"
+    }
+  ],
+  "legal_power": "State Government Article 9-1A-31 (local impact grants); local impact plans CR-005-2025 ($4,250,000 a year) and CR-019-2026 ($3,287,150 a year)",
+  "fix": "Post every award, scope, and the fund eligibility rules; report who received assistance (anonymized)",
+  "their_side": "Its 2024 tax return says its financial statements were audited by an independent accountant. We have not yet asked Second District CDC for comment.",
+  "dollars": 8337150,
+  "dollars_label": "verified",
+  "status": "open",
+  "last_checked": "2026-12-13",
+  "watch": "",
+  "benefit_ledger": {
+    "people_get": "District 8 residents: rent, utility, food help ($94,836 paid out in 2024) and events; rest unknown; mission task",
+    "county_gets": "unknown; mission task",
+    "org_gets": "County $440K FY2024, $4,250,000 FY2025, $4,087,150 FY2026, plus $853,700 in CR-060",
+    "who_pays": "MGM local impact money (state gaming revenue meant for the casino area) and county taxpayers"
+  },
+  "short_name": "Second District CDC",
+  "slug": "second-district-cdc",
+  "path": "/pg-county/missions/second-district-cdc/",
+  "public": true,
+  "their_side_status": "statement",
+  "nobody_charged": true,
+  "steps": "**Step 1. Take the mission.** Sign up (the Join button) and pick this mission. We email you to confirm the mission is yours and give you your letter: A, B, C, D or E. Don't send anything until that email arrives, so two people don't send the same version.\n\n**Step 2. Read (10 minutes).** Read \"What we already checked\" and \"What would close this gap.\" Don't redo work that's already done.\n\n**Step 3. Send YOUR version of every records request, in the order listed.** Use the version marked with your letter. Fill in the [brackets]. You can change the wording, but keep the list of records and the law line. **BCC MarylandWatch@proton.me on every email you send.** That's how we confirm it went out and the date the 30-day clock started. The \"Open in email\" button adds the BCC for you. If you copy the letter instead, add the BCC yourself. If you file through the county's online portal instead of email, forward us the confirmation email. Save any confirmation or tracking number.\n\n**If they quote a fee over $50 or deny the fee waiver: don't pay.** Forward the fee letter to MarylandWatch@proton.me the same day. We'll help you narrow the request or appeal the fee before the payment date in their letter. Never let a request close because of a fee: reply before their deadline, even if it's only to say you're narrowing it.\n\n**Step 4. If we ask you: send the request for comment.** The first Gap Closer whose records requests reach us by BCC gets the request for comment from us by email. Only that one person sends it, so no one gets flooded. Send it from your email as written, and BCC MarylandWatch@proton.me. If you can't send it within 5 days, tell us and it passes to the next person.\n\n**Step 5. Day 10 (working days): check for a delay notice.** Forward anything you got to MarylandWatch@proton.me. If nothing came, tell us that too.\n\n**Step 6. Day 30: the answer is due.** No answer? On day 31 send the follow-up letter below, and BCC us. No answer by day 45? Contact Maryland's Public Access Ombudsman (free), and BCC us on that too.\n\n**Step 7. Send us everything that comes back.** Forward every reply and attachment to MarylandWatch@proton.me exactly as you got it. Don't edit or crop anything. Tell us which \"What would close this gap\" item it answers. We check it, compare it with the other senders' results, and mark your step Done.\n\n**Ground rules.** Your request goes out in your own name and may become public. Use your version of the template, and BCC MarylandWatch@proton.me on everything you send. You can change the wording, but keep the list of records and the law line. Keep it to questions. Contact public offices and public servants, and people or groups that received public money or handle public assets, at their work or business address. Never contact anyone at home. This is public work: you can post what you get. Please also send a copy to MarylandWatch@proton.me so we can check it and update the record.",
+  "checked": [
+    "County payments: FY2024 $440,000; FY2025 $4,250,000 local impact; FY2026 $4,087,150 local impact; plus $853,700 in CR-060",
+    "Local impact plan CR-005-2025 (adopted Feb. 18, 2025) lists Second District CDC at $4,250,000 a year. The FY2025 payment matches it.",
+    "Local impact plan CR-019-2026 (adopted Apr. 14, 2026) lists it at $3,287,150 a year. FY2026 payments were $800,000 more.",
+    "2024 Form 990: $440,000 reported as 'all other contributions' (government grants line $0); runs a 'Community Assistance Fund' for District 8 residents ($94,836 paid out); 0 employees; $75,000 charitable contribution with no named recipient",
+    "2023: $2,045,703 from a related organization paid off a $2,052,347 mortgage (explained)",
+    "SDAT D18894733 active. One closed 2023 contract case. No news coverage found."
+  ],
+  "missing": [
+    "Grant agreements, scopes and reports for FY2025 and FY2026 local impact payments",
+    "The record behind the extra $800,000 paid in FY2026",
+    "Rules for who gets Community Assistance Fund help",
+    "Recipient of the $75,000"
+  ],
+  "would_close": [
+    "Posted award files and fund eligibility rules",
+    "An accounting of the $8.3M"
+  ],
+  "watch_items": [],
+  "requests": [
+    {
+      "title": "Request 1: LDC award files",
+      "intro": "- Send to: County Executive Custodian of Records, mpia-law@co.pg.md.us, 1301 McCormick Drive, Suite 4000, Largo, MD 20774\n- How: Email, or the county portal http://www.mypgc.us/mpia (save the confirmation number)\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: Second District CDC local impact grant files\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. Applications, Local Development Council recommendations, award letters, grant agreements, budgets and reports for local impact (MGM) funds paid to Second District Community Development Corporation, Inc., including $4,250,000 in FY2025 and $4,087,150 in FY2026.\n2. Any eligibility rules, guidelines, or selection criteria for a District 8 'Community Assistance Fund' or 'Community Activities Fund' administered by this organization.\n3. Reports from the organization showing how the funds were spent.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: Second District CDC local impact grant files\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. Reports from the organization showing how the funds were spent.\n2. Any eligibility rules, guidelines, or selection criteria for a District 8 'Community Assistance Fund' or 'Community Activities Fund' administered by this organization.\n3. Applications, Local Development Council recommendations, award letters, grant agreements, budgets and reports for local impact (MGM) funds paid to Second District Community Development Corporation, Inc., including $4,250,000 in FY2025 and $4,087,150 in FY2026.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request | Second District CDC local impact grant files\n\nGood day,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following. I am asking for copies of the following:\n\n1. Any eligibility rules, guidelines, or selection criteria for a District 8 'Community Assistance Fund' or 'Community Activities Fund' administered by this organization.\n2. Reports from the organization showing how the funds were spent.\n3. Applications, Local Development Council recommendations, award letters, grant agreements, budgets and reports for local impact (MGM) funds paid to Second District Community Development Corporation, Inc., including $4,250,000 in FY2025 and $4,087,150 in FY2026.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Request for public records about Second District CDC local impact grant files\n\nTo the records custodian,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I am requesting the public records listed below:\n\n1. Reports from the organization showing how the funds were spent.\n2. Applications, Local Development Council recommendations, award letters, grant agreements, budgets and reports for local impact (MGM) funds paid to Second District Community Development Corporation, Inc., including $4,250,000 in FY2025 and $4,087,150 in FY2026.\n3. Any eligibility rules, guidelines, or selection criteria for a District 8 'Community Assistance Fund' or 'Community Activities Fund' administered by this organization.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Records request (Maryland PIA): Second District CDC local impact grant files\n\nDear Records Officer,\n\nI request copies of these records under the Maryland Public Information Act, General Provisions Article Section 4-101 and following:\n\n1. Applications, Local Development Council recommendations, award letters, grant agreements, budgets and reports for local impact (MGM) funds paid to Second District Community Development Corporation, Inc., including $4,250,000 in FY2025 and $4,087,150 in FY2026.\n2. Any eligibility rules, guidelines, or selection criteria for a District 8 'Community Assistance Fund' or 'Community Activities Fund' administered by this organization.\n3. Reports from the organization showing how the funds were spent.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred. If it is easier, please send records on a rolling basis as they become available.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    },
+    {
+      "title": "Request 2: Council grant files",
+      "intro": "- Send to: Joseph Hamlin, Custodian of Records, County Council / Legislative Branch, jrhamlin@co.pg.md.us, 1301 McCormick Drive, 2nd Floor, Largo, MD 20774 (301-952-5279)\n- Copy (CC): CouncilMPIARequests@co.pg.md.us (the Council's records request inbox; the custodian copies it on every reply)\n- How: Email, or the county portal http://www.mypgc.us/mpia (save the confirmation number)\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: Second District CDC Council grants\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. Applications, award letters, agreements and reports for Council grants to Second District Community Development Corporation, Inc., including the $340,000 community action grant in FY2024 and the CR-060-2026 award of $853,700.\n2. Records showing who recommended each award.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: Second District CDC Council grants\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. Records showing who recommended each award.\n2. Applications, award letters, agreements and reports for Council grants to Second District Community Development Corporation, Inc., including the $340,000 community action grant in FY2024 and the CR-060-2026 award of $853,700.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request | Second District CDC Council grants\n\nGood day,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following. I am asking for copies of the following:\n\n1. Records showing who recommended each award.\n2. Applications, award letters, agreements and reports for Council grants to Second District Community Development Corporation, Inc., including the $340,000 community action grant in FY2024 and the CR-060-2026 award of $853,700.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Request for public records about Second District CDC Council grants\n\nTo the records custodian,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I am requesting the public records listed below:\n\n1. Records showing who recommended each award.\n2. Applications, award letters, agreements and reports for Council grants to Second District Community Development Corporation, Inc., including the $340,000 community action grant in FY2024 and the CR-060-2026 award of $853,700.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Records request (Maryland PIA): Second District CDC Council grants\n\nDear Records Officer,\n\nI request copies of these records under the Maryland Public Information Act, General Provisions Article Section 4-101 and following:\n\n1. Applications, award letters, agreements and reports for Council grants to Second District Community Development Corporation, Inc., including the $340,000 community action grant in FY2024 and the CR-060-2026 award of $853,700.\n2. Records showing who recommended each award.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred. If it is easier, please send records on a rolling basis as they become available.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    },
+    {
+      "title": "Request 3: Who approved and signed each payment",
+      "intro": "- Send to: Tia Screen, Finance Custodian, mpia-finance@co.pg.md.us, 1301 McCormick Drive, Suite 1100, Largo, MD 20774 (301-952-2540); copy to County Executive Custodian of Records, mpia-law@co.pg.md.us, 1301 McCormick Drive, Suite 4000, Largo, MD 20774; and Joseph Hamlin, Custodian of Records, County Council / Legislative Branch, jrhamlin@co.pg.md.us (Council grants are paid through the Council grants office)\n- How: Email, or the county portal http://www.mypgc.us/mpia (save the confirmation number)\n- Why: Council votes show who approved the plan. These records show who actually released the money. No public record names them today.\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: who approved Second District CDC payments\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. The payment request, voucher, or disbursement record for each payment to Second District Community Development Corporation, Inc., showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n2. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n3. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n4. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: approval and signature records for Second District CDC payments\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n2. The payment request, voucher, or disbursement record for each payment to Second District Community Development Corporation, Inc., showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n3. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n4. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request: payment authorization records, Second District CDC payments\n\nGood afternoon,\n\nAs a Maryland resident, I am requesting the following records under the Maryland Public Information Act (General Provisions Article Section 4-101 and following):\n\n1. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n2. The payment request, voucher, or disbursement record for each payment to Second District Community Development Corporation, Inc., showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n3. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n4. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Records request under the Maryland PIA: Second District CDC payments sign-offs\n\nDear Records Custodian,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following, for copies of these records:\n\n1. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n2. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n3. The payment request, voucher, or disbursement record for each payment to Second District Community Development Corporation, Inc., showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n4. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Request for public records: approvals behind Second District CDC payments\n\nGreetings,\n\nUnder the Maryland Public Information Act (General Provisions Article Section 4-101 and following), I ask for copies of the following public records:\n\n1. The payment request, voucher, or disbursement record for each payment to Second District Community Development Corporation, Inc., showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n2. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n3. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n4. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    }
+  ],
+  "follow_up": "```\nSubject: Follow-up: Public Information Act request sent [date]\n\nDear Custodian of Records,\n\nOn [date] I sent a Maryland Public Information Act request for [short description] (copy below). More than 30 days have passed and I have not received the records or a written explanation. Under General Provisions Article Section 4-203, please send the records or tell me in writing when they will be provided and why. Thank you.\n\n[Your full name]  [Email]  [Phone]\n```",
+  "sources": [
+    {
+      "title": "CR-005-2025: Local Impact Grant multiyear plan, FY2025 to FY2027 (adopted Feb. 18, 2025)",
+      "publisher": "Prince George's County Council (Legistar)",
+      "date": "2025-02-18",
+      "url": "https://princegeorgescountymd.legistar.com/LegislationDetail.aspx?ID=7105094&GUID=5B24BCEB-4C06-4B40-ADD9-34D4BE371B19",
+      "label": "verified",
+      "note": "Legistar record checked Dec 12, 2026: adopted.",
+      "id": "cr005-2025",
+      "saved_copy": "/pg-county/documents/CR-005-2025---signed-pdf-with-attachent.pdf",
+      "bytes": 1009834
+    },
+    {
+      "title": "CR-019-2026: Local Impact Grant multiyear plan, FY2026 to FY2028 (adopted Apr. 14, 2026)",
+      "publisher": "Prince George's County Council (Legistar)",
+      "date": "2026-04-14",
+      "url": "https://princegeorgescountymd.legistar.com/LegislationDetail.aspx?ID=7951866&GUID=894275D9-EF30-45C1-A508-ED7D2E8127F9",
+      "label": "verified",
+      "note": "Legistar record checked Dec 12, 2026: adopted.",
+      "id": "cr019-2026",
+      "saved_copy": "/pg-county/documents/CR-019-2026-Attachment-A-DR-2.pdf",
+      "bytes": 116123
+    },
+    {
+      "title": "County Spending Information, FY2024",
+      "publisher": "Prince George's County open data",
+      "url": "https://data.princegeorgescountymd.gov/d/f7ji-kggf",
+      "label": "verified",
+      "note": "Payments by payee. No payment dates.",
+      "id": "county-spending-fy2024"
+    },
+    {
+      "title": "County Spending Information, FY2025",
+      "publisher": "Prince George's County open data",
+      "url": "https://data.princegeorgescountymd.gov/d/5aqg-y7tm",
+      "label": "verified",
+      "note": "Payments by payee. No payment dates.",
+      "id": "county-spending-fy2025"
+    },
+    {
+      "title": "County Spending Information, FY2026",
+      "publisher": "Prince George's County open data",
+      "url": "https://data.princegeorgescountymd.gov/d/axtq-y5nt",
+      "label": "verified",
+      "note": "Payments by payee. No payment dates.",
+      "id": "county-spending-fy2026"
+    },
+    {
+      "title": "CR-060-2026, Attachment A (DR-2): final award list",
+      "publisher": "Prince George's County Council (Legistar)",
+      "date": "2026-06-09",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/485922a2-9a71-448e-8dbe-c4ecf902d09c.pdf",
+      "label": "verified",
+      "id": "cr060-attachment-a",
+      "saved_copy": "/pg-county/documents/CR-060-2026-Attachment-A-DR-2.pdf",
+      "bytes": 63138
+    },
+    {
+      "id": "sdcdc-990",
+      "title": "Second District CDC, Form 990 filings (EIN 36-4937160)",
+      "publisher": "IRS e-file data via ProPublica Nonprofit Explorer",
+      "url": "https://projects.propublica.org/nonprofits/organizations/364937160",
+      "label": "verified"
+    },
+    {
+      "title": "Maryland Business Express entity search (SDAT)",
+      "publisher": "Maryland State Department of Assessments and Taxation",
+      "url": "https://egov.maryland.gov/BusinessExpress/EntitySearch",
+      "label": "verified",
+      "note": "Search by the entity ID given on the page.",
+      "id": "sdat-search"
+    }
+  ],
+  "related": [],
+  "impact": {
+    "affects": [
+      "District 8 residents who ask the Community Assistance Fund for help with rent, utilities and food. No posted rules say who qualifies or how to apply.",
+      "People who live near MGM National Harbor. Local impact money is meant for the area around the casino.",
+      "County taxpayers and the state, whose gaming revenue funds local impact grants."
+    ],
+    "at_stake": [
+      {
+        "amount": 8337150,
+        "label": "verified",
+        "what": "Local impact payments in FY2025 and FY2026. The plans post the amounts. No grant agreements, scopes, reports or fund eligibility rules are posted."
+      },
+      {
+        "amount": 800000,
+        "label": "our-math",
+        "what": "Paid in FY2026 beyond the $3,287,150 listed in CR-019-2026, with no posted record explaining it."
+      },
+      {
+        "amount": 853700,
+        "label": "verified",
+        "what": "More awarded in CR-060-2026."
+      }
+    ],
+    "recover": [
+      {
+        "who": "County Executive (local impact money)",
+        "how": "Under each local impact grant agreement, if the money wasn't spent on the approved purpose or is unspent."
+      }
+    ],
+    "before_recovery": "The award files, the fund's eligibility rules, and an accounting of the $8.3 million.",
+    "note_all": "Nothing here says anyone owes money. It shows what is at stake if the paperwork never comes, and who has the power to ask for money back if the records show it wasn't spent as agreed."
+  },
+  "timeline": [
+    {
+      "date": "FY2026",
+      "text": "The county pays Second District CDC $4,087,150 in local impact money.",
+      "source": "county-spending-fy2026",
+      "label": "verified"
+    },
+    {
+      "date": "FY2026",
+      "text": "Our math: FY2026 payments were $800,000 more than the $3,287,150 in CR-019-2026. We found no posted record explaining the difference.",
+      "source": "cr019-2026",
+      "label": "our-math"
+    },
+    {
+      "date": "FY2025",
+      "text": "The county pays Second District CDC $4,250,000 in local impact money, matching CR-005-2025.",
+      "source": "county-spending-fy2025",
+      "label": "verified"
+    },
+    {
+      "date": "FY2024",
+      "text": "The county pays Second District CDC $440,000.",
+      "source": "county-spending-fy2024",
+      "label": "verified"
+    },
+    {
+      "date": "2026-06-29",
+      "text": "The Council adopts CR-060-2026, which includes $853,700 more for Second District CDC.",
+      "source": "cr060-attachment-a",
+      "label": "verified"
+    },
+    {
+      "date": "2026-04-14",
+      "text": "The Council adopts CR-019-2026, a new local impact plan that lists Second District CDC at $3,287,150 a year for FY2026 to FY2028.",
+      "source": "cr019-2026",
+      "label": "verified"
+    },
+    {
+      "date": "2026-03-24",
+      "text": "The Council, sitting as the Committee of the Whole, amends CR-019-2026. As introduced, the plan listed Second District CDC at $5,200,000. The adopted version lists $3,287,150 a year.",
+      "source": "cr019-2026",
+      "label": "verified"
+    },
+    {
+      "date": "2025-02-18",
+      "text": "The Council adopts CR-005-2025, a local impact plan that lists Second District CDC at $4,250,000 a year for FY2025 to FY2027.",
+      "source": "cr005-2025",
+      "label": "verified"
+    }
+  ]
+}

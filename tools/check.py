@@ -51,7 +51,7 @@ for f in sorted((content / "missions").glob("*.json")) if (content / "missions")
     for s in m.get("sources", []):
         if s.get("label") not in LABELS:
             problems.append(f"{rel}: source '{s.get('title')}' has no label")
-        if not s.get("url") and not s.get("saved_copy"):
+        if not s.get("url") and not s.get("saved_copy") and not (s.get("label") == "our-math" and s.get("note")):  # Lawrence OK Dec 13, 2026: our math passes when the note shows the arithmetic
             problems.append(f"{rel}: source '{s.get('title')}' has no official link or saved copy")
     for e in m.get("timeline", []):
         if e.get("label") not in LABELS or not e.get("source"):

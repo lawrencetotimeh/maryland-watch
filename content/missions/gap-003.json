@@ -1,0 +1,267 @@
+{
+  "id": "gap-003",
+  "title": "The Edward Charles Foundation paid out $2.4 million in Council grant money. The promised audit has no date.",
+  "county": "pg-county",
+  "what_is_missing": "From FY2024 to FY2026, the Edward Charles Foundation, a Beverly Hills fiscal sponsor, received $12,822,501.81 in County Council grant money. It paid out $2,447,906.28 and has returned $9,774,595.53 (County Executive statement, Dec 4, 2026). The County Auditor will audit how the money was paid out. No date has been given. What did the $2.4 million pay for, and when will the audit be public?",
+  "open_since": "2026-12-04",
+  "who_can_close": [
+    {
+      "slug": "office-county-auditor",
+      "name": "County Auditor (heads the Office of Audits and Investigations)"
+    },
+    {
+      "slug": "county-council",
+      "name": "Prince George's County Council"
+    },
+    {
+      "slug": "county-executive",
+      "name": "Prince George's County Executive"
+    }
+  ],
+  "legal_power": "The County Executive announced the County Auditor's audit (Dec 4, 2026).",
+  "fix": "Publish the audit scope, the team and a due date",
+  "their_side": "The County Executive said the foundation's cooperation 'will enable the County Auditor to conduct a thorough audit' (Dec 4, 2026). Then-Chair Oriadha said there has been no finding of wrongdoing (Oct 13, 2026).",
+  "dollars": 2447906.28,
+  "dollars_label": "verified",
+  "status": "open",
+  "last_checked": "2026-12-13",
+  "watch": "County Auditor ECF audit (promised Dec 4, 2026)",
+  "short_name": "Edward Charles Foundation (Beverly Hills)",
+  "slug": "edward-charles-foundation",
+  "path": "/pg-county/missions/edward-charles-foundation/",
+  "public": true,
+  "their_side_status": "statement",
+  "nobody_charged": true,
+  "steps": "**Step 1. Take the mission.** Sign up (the Join button) and pick this mission. We email you to confirm the mission is yours and give you your letter: A, B, C, D or E. Don't send anything until that email arrives, so two people don't send the same version.\n\n**Step 2. Read (10 minutes).** Read \"What we already checked\" and \"What would close this gap.\" Don't redo work that's already done.\n\n**Step 3. Send YOUR version of every records request, in the order listed.** Use the version marked with your letter. Fill in the [brackets]. You can change the wording, but keep the list of records and the law line. **BCC MarylandWatch@proton.me on every email you send.** That's how we confirm it went out and the date the 30-day clock started. The \"Open in email\" button adds the BCC for you. If you copy the letter instead, add the BCC yourself. If you file through the county's online portal instead of email, forward us the confirmation email. Save any confirmation or tracking number.\n\n**If they quote a fee over $50 or deny the fee waiver: don't pay.** Forward the fee letter to MarylandWatch@proton.me the same day. We'll help you narrow the request or appeal the fee before the payment date in their letter. Never let a request close because of a fee: reply before their deadline, even if it's only to say you're narrowing it.\n\n**Step 4. If we ask you: send the request for comment.** The first Gap Closer whose records requests reach us by BCC gets the request for comment from us by email. Only that one person sends it, so no one gets flooded. Send it from your email as written, and BCC MarylandWatch@proton.me. If you can't send it within 5 days, tell us and it passes to the next person.\n\n**Step 5. Day 10 (working days): check for a delay notice.** Forward anything you got to MarylandWatch@proton.me. If nothing came, tell us that too.\n\n**Step 6. Day 30: the answer is due.** No answer? On day 31 send the follow-up letter below, and BCC us. No answer by day 45? Contact Maryland's Public Access Ombudsman (free), and BCC us on that too.\n\n**Step 7. Send us everything that comes back.** Forward every reply and attachment to MarylandWatch@proton.me exactly as you got it. Don't edit or crop anything. Tell us which \"What would close this gap\" item it answers. We check it, compare it with the other senders' results, and mark your step Done.\n\n**Ground rules.** Your request goes out in your own name and may become public. Use your version of the template, and BCC MarylandWatch@proton.me on everything you send. You can change the wording, but keep the list of records and the law line. Keep it to questions. Contact public offices and public servants, and people or groups that received public money or handle public assets, at their work or business address. Never contact anyone at home. This is public work: you can post what you get. Please also send a copy to MarylandWatch@proton.me so we can check it and update the record.",
+  "checked": [
+    "$12,822,501.81 in County Council grant money received by the Edward Charles Foundation, FY2024 to FY2026 (County Executive statement, Dec 4, 2026)",
+    "Returned: $7,635,000 (Oct 22) + $2,139,595.53 (Dec 4) = $9,774,595.53 (County Executive statement Dec 4, 2026)",
+    "$2,447,906.28 paid out; $600,000 kept as a reserve for \"documented project obligations and closeout costs\" (County Executive statement, Dec 4, 2026)",
+    "County Auditor audit announced Dec 4, 2026; no date (County Executive statement)",
+    "Office of Audits and Investigations investigation requested Oct 13, 2026 (County Executive release)",
+    "$925,000 for a \"Non-Profit Organization Recreation Pilot Program\" run by the Council, FY2026 County and M-NCPPC agreement, Section 3.1. The agreement names no recipient. News reports tie it to Community on the Frontline (NBC4, Nov 16, 2026)",
+    "Edward Charles Foundation lines on the Council's posted FY2025 and FY2026 award lists total $1,899,000"
+  ],
+  "missing": [
+    "What the $2,447,906.28 paid for",
+    "Return of the $600,000 reserve",
+    "Audit release date"
+  ],
+  "would_close": [
+    "Published audit with line-item spending",
+    "Proof the reserve was returned"
+  ],
+  "watch_items": [
+    "County Auditor audit of the Edward Charles Foundation money; Office of Audits and Investigations report. Pull the day each drops."
+  ],
+  "requests": [
+    {
+      "title": "Request 1: Return and accounting records",
+      "intro": "- Send to: County Executive Custodian of Records, mpia-law@co.pg.md.us, 1301 McCormick Drive, Suite 4000, Largo, MD 20774\n- How: Email, or the county portal http://www.mypgc.us/mpia (save the confirmation number)\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: Edward Charles Foundation funds\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. The accounting, ledgers, and documentation provided by the Edward Charles Foundation to Prince George's County about Council grant funds for Community on the Frontline.\n2. Records of each return of funds (dates, amounts) and any agreement about the $600,000 reserve.\n3. The scope and expected completion date of the County Auditor's audit.\n\nTime period: January 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: Edward Charles Foundation funds\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. The scope and expected completion date of the County Auditor's audit.\n2. Records of each return of funds (dates, amounts) and any agreement about the $600,000 reserve.\n3. The accounting, ledgers, and documentation provided by the Edward Charles Foundation to Prince George's County about Council grant funds for Community on the Frontline.\n\nTime period: January 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request | Edward Charles Foundation funds\n\nGood day,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following. I am asking for copies of the following:\n\n1. Records of each return of funds (dates, amounts) and any agreement about the $600,000 reserve.\n2. The scope and expected completion date of the County Auditor's audit.\n3. The accounting, ledgers, and documentation provided by the Edward Charles Foundation to Prince George's County about Council grant funds for Community on the Frontline.\n\nTime period: January 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Request for public records about Edward Charles Foundation funds\n\nTo the records custodian,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I am requesting the public records listed below:\n\n1. The scope and expected completion date of the County Auditor's audit.\n2. The accounting, ledgers, and documentation provided by the Edward Charles Foundation to Prince George's County about Council grant funds for Community on the Frontline.\n3. Records of each return of funds (dates, amounts) and any agreement about the $600,000 reserve.\n\nTime period: January 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Records request (Maryland PIA): Edward Charles Foundation funds\n\nDear Records Officer,\n\nI request copies of these records under the Maryland Public Information Act, General Provisions Article Section 4-101 and following:\n\n1. The accounting, ledgers, and documentation provided by the Edward Charles Foundation to Prince George's County about Council grant funds for Community on the Frontline.\n2. Records of each return of funds (dates, amounts) and any agreement about the $600,000 reserve.\n3. The scope and expected completion date of the County Auditor's audit.\n\nTime period: January 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred. If it is easier, please send records on a rolling basis as they become available.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    },
+    {
+      "title": "Request 2: Who approved and signed each payment",
+      "intro": "- Send to: Tia Screen, Finance Custodian, mpia-finance@co.pg.md.us, 1301 McCormick Drive, Suite 1100, Largo, MD 20774 (301-952-2540); copy to County Executive Custodian of Records, mpia-law@co.pg.md.us, 1301 McCormick Drive, Suite 4000, Largo, MD 20774; and Joseph Hamlin, Custodian of Records, County Council / Legislative Branch, jrhamlin@co.pg.md.us (Council grants are paid through the Council grants office)\n- Also copy (CC): CouncilMPIARequests@co.pg.md.us (the Council's records request inbox)\n- How: Email, or the county portal http://www.mypgc.us/mpia (save the confirmation number)\n- Why: Council votes show who approved the plan. These records show who actually released the money. No public record names them today.\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: who approved Edward Charles Foundation payments\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. The payment request, voucher, or disbursement record for each payment to Edward Charles Foundation, or any fiscal sponsor, for Community on the Frontline, showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n2. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n3. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n4. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n\nTime period: January 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: approval and signature records for Edward Charles Foundation payments\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n2. The payment request, voucher, or disbursement record for each payment to Edward Charles Foundation, or any fiscal sponsor, for Community on the Frontline, showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n3. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n4. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n\nTime period: January 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request: payment authorization records, Edward Charles Foundation payments\n\nGood afternoon,\n\nAs a Maryland resident, I am requesting the following records under the Maryland Public Information Act (General Provisions Article Section 4-101 and following):\n\n1. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n2. The payment request, voucher, or disbursement record for each payment to Edward Charles Foundation, or any fiscal sponsor, for Community on the Frontline, showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n3. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n4. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n\nTime period: January 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Records request under the Maryland PIA: Edward Charles Foundation payments sign-offs\n\nDear Records Custodian,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following, for copies of these records:\n\n1. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n2. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n3. The payment request, voucher, or disbursement record for each payment to Edward Charles Foundation, or any fiscal sponsor, for Community on the Frontline, showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n4. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n\nTime period: January 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Request for public records: approvals behind Edward Charles Foundation payments\n\nGreetings,\n\nUnder the Maryland Public Information Act (General Provisions Article Section 4-101 and following), I ask for copies of the following public records:\n\n1. The payment request, voucher, or disbursement record for each payment to Edward Charles Foundation, or any fiscal sponsor, for Community on the Frontline, showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n2. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n3. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n4. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n\nTime period: January 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    }
+  ],
+  "follow_up": "```\nSubject: Follow-up: Public Information Act request sent [date]\n\nDear Custodian of Records,\n\nOn [date] I sent a Maryland Public Information Act request for [short description] (copy below). More than 30 days have passed and I have not received the records or a written explanation. Under General Provisions Article Section 4-203, please send the records or tell me in writing when they will be provided and why. Thank you.\n\n[Your full name]  [Email]  [Phone]\n```",
+  "sources": [
+    {
+      "id": "ce-statement-2026-12-04",
+      "title": "Statement of County Executive Aisha N. Braveboy on the Return of County Council Grant Funds",
+      "publisher": "Prince George's County Executive",
+      "date": "2026-12-04",
+      "url": "https://www.princegeorgescountymd.gov/departments-offices/news-events/news/statement-aisha-n-braveboy-prince-georges-county-executive-return-county-council-grant-funds",
+      "label": "verified"
+    },
+    {
+      "id": "ce-release-2026-10-13",
+      "title": "County Executive Aisha N. Braveboy Orders Transparency and Accountability in the Administration of County Grant Funds",
+      "publisher": "Prince George's County Executive",
+      "date": "2026-10-13",
+      "url": "https://www.princegeorgescountymd.gov/departments-offices/news-events/news/county-executive-aisha-n-braveboy-orders-transparency-and-accountability-administration-county-grant",
+      "label": "verified"
+    },
+    {
+      "id": "chair-statement-2026-10-13",
+      "title": "Statement from County Council Chair Krystal Oriadha on Project Charges Funding",
+      "publisher": "Prince George's County Council",
+      "date": "2026-10-13",
+      "url": "https://pgccouncil.us/m/newsflash/Home/Detail/2102",
+      "label": "verified"
+    },
+    {
+      "id": "fy26-mou-15520",
+      "title": "FY2026 Memorandum of Understanding, County and M-NCPPC, Intergovernmental Transfers (Section 3.1, $925,000 recreation pilot)",
+      "publisher": "Prince George's County Council document center",
+      "url": "https://www.pgccouncil.us/DocumentCenter/View/15520",
+      "label": "verified"
+    },
+    {
+      "id": "council-award-lists",
+      "title": "Council grant award lists, FY2025 and FY2026 (Non-Departmental, Discretionary Fund, District 7)",
+      "publisher": "Prince George's County Council",
+      "url": "https://pgccouncil.us/320/Grants",
+      "label": "verified",
+      "note": "Edward Charles Foundation lines total $1,899,000."
+    },
+    {
+      "id": "nbc4-2026-10-01",
+      "title": "Prince George's County Council awarded millions to 'best friend' of council chair",
+      "publisher": "NBC4 Washington",
+      "date": "2026-10-01",
+      "label": "news",
+      "url": "https://www.nbcwashington.com/investigations/prince-georges-county-council-awarded-millions-to-best-friend-of-council-chair/4162158/"
+    },
+    {
+      "id": "nbc4-2026-09-18",
+      "title": "Inside the Prince George's fight for control of millions in park, planning funds",
+      "publisher": "NBC4 Washington",
+      "date": "2026-09-18",
+      "url": "https://www.nbcwashington.com/investigations/inside-the-prince-georges-fight-for-control-of-millions-in-park-planning-funds/4156476/",
+      "label": "news"
+    }
+  ],
+  "related": [
+    {
+      "id": "gap-001",
+      "title": "No posted open call, application or scoring for the $925,000 Council recreation pilot",
+      "what_is_missing": "When the Council adopted the FY2026 budget, it set aside $925,000 in park recreation money for a \"Non-Profit Organization Recreation Pilot Program\" run by the County Council (FY2026 County and M-NCPPC agreement, Section 3.1). News reports say the Council paid $925,000 in January 2026 to the Edward Charles Foundation of Beverly Hills, the fiscal sponsor for Community on the Frontline, and that the group's founder confirmed the money went to her organization (news: NBC4, Sept 18 and Oct 1, 2026). We found no posted open call, list of applicants or scoring. How was the group chosen?",
+      "open_since": "2026-01-01",
+      "open_since_label": "January 2026, per news reports of the payment",
+      "legal_power": "Council adopted the FY2026 budget with the $925,000 pilot (FY26 MOU Sec. 3.1)",
+      "fix": "Post the open call, every applicant, the scoring and the signed grant agreement at the time of award",
+      "their_side": "Then-Council Chair Krystal Oriadha said on Oct 13, 2026 that there has been no finding of wrongdoing by the Council or the organization, and called for a clear, public accounting of where the money went (Council statement).",
+      "dollars": 925000,
+      "dollars_label": "verified",
+      "status": "open",
+      "last_checked": "2026-12-13",
+      "watch": "",
+      "who_can_close": [
+        "Prince George's County Council"
+      ]
+    },
+    {
+      "id": "gap-004",
+      "title": "$600,000 still held by the fiscal sponsor for 'obligations and closeout costs'",
+      "what_is_missing": "The Edward Charles Foundation is keeping $600,000 \"to meet documented project obligations and closeout costs\" and says it will return the rest after paying them (County Executive statement, Dec 4, 2026). No list of those obligations and no return date are posted. What are the obligations, and when does the rest come back?",
+      "open_since": "2026-12-04",
+      "legal_power": "Grant agreement terms (not posted)",
+      "fix": "Post the list of obligations and a return date for the balance",
+      "their_side": "The foundation's stated reason, as reported in the County Executive's Dec 4, 2026 statement: it will keep a reserve to meet documented project obligations and closeout costs and return the remainder after paying them.",
+      "dollars": 600000,
+      "dollars_label": "verified",
+      "status": "open",
+      "last_checked": "2026-12-13",
+      "watch": "Return of unused part of $600K reserve",
+      "who_can_close": [
+        "Prince George's County Executive",
+        "County Office of Finance"
+      ]
+    },
+    {
+      "id": "gap-017",
+      "title": "Two promised reviews of Council grant money have no report and no date",
+      "what_is_missing": "On Oct 13, 2026, the County Executive asked the Office of Audits and Investigations to investigate how county grant money was used. On Dec 4, she said the County Auditor will audit the money the Edward Charles Foundation paid out. Neither review has a public due date. A promise is not an answer. We track each one until it is published.",
+      "open_since": "2026-10-13",
+      "legal_power": "County Executive release, Oct 13, 2026 (request to the Office of Audits and Investigations); County Executive statement, Dec 4, 2026 (County Auditor audit)",
+      "fix": "Publish due dates and release each report the day it is final",
+      "their_side": "County Executive statements, Oct 13 and Dec 4, 2026. Then-Chair Oriadha called for a clear, public accounting of where the money went (Oct 13, 2026).",
+      "dollars": null,
+      "dollars_label": "",
+      "status": "open",
+      "last_checked": "2026-12-13",
+      "watch": "Office of Audits and Investigations report; County Auditor ECF audit. Pull same day.",
+      "who_can_close": [
+        "County Council Office of Audits and Investigations",
+        "Prince George's County Council",
+        "Prince George's County Executive"
+      ]
+    }
+  ],
+  "impact": {
+    "affects": [
+      "Residents that Community on the Frontline programs were meant to serve.",
+      "County taxpayers. Council grant money went through a fiscal sponsor based in Beverly Hills, California.",
+      "Groups that could have applied for the same money through an open process."
+    ],
+    "at_stake": [
+      {
+        "amount": 2447906.28,
+        "label": "verified",
+        "what": "Paid out by the Edward Charles Foundation, FY2024 to FY2026. No public accounting yet."
+      },
+      {
+        "amount": 600000,
+        "label": "verified",
+        "what": "Still held by the foundation as a reserve."
+      }
+    ],
+    "recover": [
+      {
+        "who": "County Council and County Executive",
+        "how": "Under the grant agreements, if the money was not spent on the approved purpose. The agreements are among the records we are asking for."
+      }
+    ],
+    "before_recovery": "The County Auditor's audit, published, and the list of obligations paid from the reserve.",
+    "note_all": "Nothing here says anyone owes money. It shows what is at stake if the paperwork never comes, and who has the power to ask for money back if the records show it wasn't spent as agreed."
+  },
+  "timeline": [
+    {
+      "date": "FY2026",
+      "text": "The Council's posted award lists show $1,243,000 to the Edward Charles Foundation.",
+      "source": "council-award-lists",
+      "label": "verified"
+    },
+    {
+      "date": "FY2025",
+      "text": "The Council's posted award lists show $656,000 to the Edward Charles Foundation ($606,000 non-departmental, $50,000 District 7).",
+      "source": "council-award-lists",
+      "label": "verified"
+    },
+    {
+      "date": "2026-12-04",
+      "text": "The foundation returns $2,139,595.53 more, for $9,774,595.53 in all. It keeps $600,000 as a reserve. The County Executive says the County Auditor will audit the money it paid out. No date is given.",
+      "source": "ce-statement-2026-12-04",
+      "label": "verified"
+    },
+    {
+      "date": "2026-10-22",
+      "text": "The Edward Charles Foundation returns $7,635,000 to the County.",
+      "source": "ce-statement-2026-12-04",
+      "label": "verified"
+    },
+    {
+      "date": "2026-10-13",
+      "text": "The County Executive asks the Office of Audits and Investigations to investigate how county grant money was used. The Council Chair says she and the County Executive asked for the second project-charges payment back.",
+      "source": "ce-release-2026-10-13",
+      "label": "verified"
+    },
+    {
+      "date": "2026-06-22",
+      "text": "The Council's grants team transfers another $7.6 million to the Edward Charles Foundation.",
+      "source": "nbc4-2026-10-01",
+      "label": "news"
+    },
+    {
+      "date": "2026-01",
+      "text": "The Council pays $925,000 to the Edward Charles Foundation. The founder of Community on the Frontline later tells NBC4 the money went to her group.",
+      "source": "nbc4-2026-10-01",
+      "label": "news"
+    }
+  ]
+}

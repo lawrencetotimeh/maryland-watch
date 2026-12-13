@@ -228,7 +228,21 @@ class Site:
             lab = "news" if re.search(r"WUSA9|WJLA|Banner|Patch|WTOP|Post|NBC|Fox|ABC|CBS", ts) else "words"
             note = "<p>As reported in the news. We have not received a statement from them directly.</p>" if lab == "news" else ""
             side = f"<p>{E(ts)}</p><p>{chip(lab)}</p>{note}"
-        charged = '<p class="charged">Nobody has been charged with a crime in connection with this.</p>' if m.get("nobody_charged") else ""
+        rel = ""
+        for r in m.get("related", []):
+            rd = days_since(r["open_since"], self.today)
+            amt = f'<p><strong class="num">{money(r["dollars"])}</strong> {chip(r.get("dollars_label"))}</p>' if r.get("dollars") else ""
+            rwho = "".join(f"<li>{E(w)}</li>" for w in r.get("who_can_close", []))
+            rts = E(r.get("their_side", ""))
+            rel += (f'<section class="related-gap"><h3>{E(r["title"])}</h3>'
+                    f'<p class="meta"><strong class="num">{rd:,}</strong> days open (since {E(r.get("open_since_label") or nice_date(r["open_since"]))})</p>'
+                    f'{amt}<p>{E(r.get("what_is_missing",""))}</p>'
+                    f'<p><strong>Who can close it:</strong></p><ul class="who">{rwho}</ul>'
+                    f'<p><strong>What would fix it:</strong> {E(r.get("fix",""))}</p>'
+                    f'<p><strong>Their side:</strong> {rts}</p></section>')
+        if rel:
+            rel = f'<h2>More gaps in this mission</h2>{rel}'
+        charged = '<p class="charged">We are asking for the records, not accusing anyone.</p>' if m.get("nobody_charged") else ""
         tl = ""
         for e in sorted(m.get("timeline", []), key=lambda e: _sortkey(e["date"]), reverse=True):
             s = src.get(e.get("source"), {})
@@ -263,6 +277,7 @@ class Site:
 <h3>The rule</h3><p>{E(m.get('legal_power',''))}</p>
 <section class="their-side"><h2>Their side</h2>{side}</section>
 {charged}
+{rel}
 <h2>Timeline</h2><ol class="timeline">{tl}</ol>
 <h2>What we already checked</h2>{lst(m.get('checked'))}
 <h2>What is still missing</h2>{lst(m.get('missing'))}

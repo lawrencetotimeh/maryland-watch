@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "gap-011",
+    "short_name": "Damascus House",
+    "title": "County auditors said to pause Damascus House's county grants in 2023. We found no record the problems were fixed.",
+    "slug": "damascus-house",
+    "path": "/pg-county/missions/damascus-house/",
+    "dollars": 7691250.9,
+    "dollars_label": "our-math",
+    "open_since": "2023-05-01",
+    "status": "open",
+    "last_checked": "2026-12-13"
+  },
+  {
+    "id": "gap-012",
+    "short_name": "Joan's House",
+    "title": "$3.4 million in county money to Joan's House with no public accounting, and an audit that wasn't ready",
+    "slug": "joans-house",
+    "path": "/pg-county/missions/joans-house/",
+    "dollars": 3404000,
+    "dollars_label": "verified",
+    "open_since": "2023-07-01",
+    "status": "open",
+    "last_checked": "2026-12-13"
+  },
+  {
+    "id": "gap-013",
+    "short_name": "Second District CDC",
+    "title": "Second District CDC got $8.3 million in MGM local impact money in two years. No agreements, reports or fund rules are posted.",
+    "slug": "second-district-cdc",
+    "path": "/pg-county/missions/second-district-cdc/",
+    "dollars": 8337150,
+    "dollars_label": "verified",
+    "open_since": "2024-07-01",
+    "status": "open",
+    "last_checked": "2026-12-13"
+  },
+  {
+    "id": "gap-007",
+    "short_name": "CR-060 local impact awards",
+    "title": "$4,053,700 in MGM local impact money was awarded to three District 8 groups with no posted application or scoring",
+    "slug": "cr-060",
+    "path": "/pg-county/missions/cr-060/",
+    "dollars": 4053700,
+    "dollars_label": "verified",
+    "open_since": "2026-05-29",
+    "status": "open",
+    "last_checked": "2026-12-13"
+  },
+  {
+    "id": "gap-014",
+    "short_name": "Adullam Church awards",
+    "title": "Adullam Church got $3 million in county money in FY2026. No grant agreements or reports are posted, and churches file no public tax return.",
+    "slug": "adullam",
+    "path": "/pg-county/missions/adullam/",
+    "dollars": 3025000,
+    "dollars_label": "verified",
+    "open_since": "2025-07-01",
+    "status": "open",
+    "last_checked": "2026-12-13"
+  },
+  {
+    "id": "gap-003",
+    "short_name": "Edward Charles Foundation (Beverly Hills)",
+    "title": "The Edward Charles Foundation paid out $2.4 million in Council grant money. The promised audit has no date.",
+    "slug": "edward-charles-foundation",
+    "path": "/pg-county/missions/edward-charles-foundation/",
+    "dollars": 2447906.28,
+    "dollars_label": "verified",
+    "open_since": "2026-12-04",
+    "status": "open",
+    "last_checked": "2026-12-13"
+  }
+]

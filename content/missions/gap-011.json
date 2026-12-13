@@ -1,0 +1,264 @@
+{
+  "id": "gap-011",
+  "title": "County auditors said to pause Damascus House's county grants in 2023. We found no record the problems were fixed.",
+  "county": "pg-county",
+  "what_is_missing": "In May 2023, the County Council's auditors reviewed $89,810 in county grants to Damascus House Community Development Corporation. They could not confirm the money was spent as intended. They recommended pausing county grants until the problems were fixed. We found no public follow-up showing they were. Since then, public money kept coming: about $7.1 million paid so far on a federal supportive-housing contract, $485,300 from the state, and $81,675 in county Health Department contract payments in FY2026. The audit's recommendation covered county grants, so it may not reach a Health Department contract. Were the problems fixed? Did the other funders know about the audit?",
+  "open_since": "2023-05-01",
+  "open_since_label": "May 2023",
+  "who_can_close": [
+    {
+      "slug": "county-office-of-audits-and-investigations",
+      "name": "County Council Office of Audits and Investigations"
+    },
+    {
+      "slug": "county-council",
+      "name": "Prince George's County Council"
+    },
+    {
+      "slug": "county-executive",
+      "name": "Prince George's County Executive"
+    },
+    {
+      "slug": "md-community-health-resources-commission",
+      "name": "Maryland Community Health Resources Commission"
+    },
+    {
+      "slug": "csosa",
+      "name": "Court Services and Offender Supervision Agency (federal)"
+    }
+  ],
+  "legal_power": "Council Resolution 51-1991 requires Office of Audits and Investigations grant audits; audit report recommended discontinuing funding until rectified",
+  "fix": "Post a follow-up audit or written finding that the issues were rectified, before any new award",
+  "their_side": "The audit notes that the Executive Director gave auditors some records after the draft and reported adding five independent board members. The auditors could not confirm all of it (audit Notes 1-4). We have not yet asked Damascus House for comment.",
+  "dollars": 7691250.9,
+  "dollars_label": "our-math",
+  "status": "open",
+  "last_checked": "2026-12-13",
+  "watch": "",
+  "benefit_ledger": {
+    "people_get": "Reentry housing and services (per its mission); outcomes unknown; mission task",
+    "county_gets": "unknown; mission task",
+    "org_gets": "County FY2026 $81,675 (Health); state payments $485,300 since FY2024 (GOCPP $283,437; MDH $201,863) plus a $650,000 CHRC grant award FY2025 (may overlap MDH payments); federal CSOSA contract $13,065,725.55 award, $7,124,275.90 outlaid; DOJ grant $745,739",
+    "who_pays": "County, state and federal taxpayers"
+  },
+  "short_name": "Damascus House",
+  "slug": "damascus-house",
+  "path": "/pg-county/missions/damascus-house/",
+  "public": true,
+  "their_side_status": "statement",
+  "nobody_charged": true,
+  "steps": "**Step 1. Take the mission.** Sign up (the Join button) and pick this mission. We email you to confirm the mission is yours and give you your letter: A, B, C, D or E. Don't send anything until that email arrives, so two people don't send the same version.\n\n**Step 2. Read (10 minutes).** Read \"What we already checked\" and \"What would close this gap.\" Don't redo work that's already done.\n\n**Step 3. Send YOUR version of every records request, in the order listed.** Use the version marked with your letter. Fill in the [brackets]. You can change the wording, but keep the list of records and the law line. **BCC MarylandWatch@proton.me on every email you send.** That's how we confirm it went out and the date the 30-day clock started. The \"Open in email\" button adds the BCC for you. If you copy the letter instead, add the BCC yourself. If you file through the county's online portal instead of email, forward us the confirmation email. Save any confirmation or tracking number.\n\n**If they quote a fee over $50 or deny the fee waiver: don't pay.** Forward the fee letter to MarylandWatch@proton.me the same day. We'll help you narrow the request or appeal the fee before the payment date in their letter. Never let a request close because of a fee: reply before their deadline, even if it's only to say you're narrowing it.\n\n**Step 4. If we ask you: send the request for comment.** The first Gap Closer whose records requests reach us by BCC gets the request for comment from us by email. Only that one person sends it, so no one gets flooded. Send it from your email as written, and BCC MarylandWatch@proton.me. If you can't send it within 5 days, tell us and it passes to the next person.\n\n**Step 5. Day 10 (working days): check for a delay notice.** Forward anything you got to MarylandWatch@proton.me. If nothing came, tell us that too.\n\n**Step 6. Day 30: the answer is due.** No answer? On day 31 send the follow-up letter below, and BCC us. No answer by day 45? Contact Maryland's Public Access Ombudsman (free), and BCC us on that too.\n\n**Step 7. Send us everything that comes back.** Forward every reply and attachment to MarylandWatch@proton.me exactly as you got it. Don't edit or crop anything. Tell us which \"What would close this gap\" item it answers. We check it, compare it with the other senders' results, and mark your step Done.\n\n**Ground rules.** Your request goes out in your own name and may become public. Use your version of the template, and BCC MarylandWatch@proton.me on everything you send. You can change the wording, but keep the list of records and the law line. Keep it to questions. Contact public offices and public servants, and people or groups that received public money or handle public assets, at their work or business address. Never contact anyone at home. This is public work: you can post what you get. Please also send a copy to MarylandWatch@proton.me so we can check it and update the record.",
+  "checked": [
+    "May 2023 county audit of Damascus House Community Development Corp: recommended discontinuing funding until rectified",
+    "Same legal entity as 'Damascus House Foundation, Inc.' (old name, SDAT D16767089)",
+    "County FY2026: $81,675 Health Department contract services (county Spending Information, axtq-y5nt)",
+    "State: payments $485,300 since FY2024 (GOCPP, MDH); $650,000 CHRC grant FY2025 (opendata.maryland.gov 7syw-q4cy, absk-avps)",
+    "Federal: CSOSA contract 9594CS23C0043, $13,065,725.55, 9/30/2023-9/29/2027, $7,124,275.90 outlaid; DOJ grant 15PBJA22GG01770SCAX $745,739 (USAspending)",
+    "No SAM.gov exclusion. State court: only side-party (garnishee-type) cases. No news coverage found.",
+    "Our math: $7,691,250.90 paid since the audit (payments only)"
+  ],
+  "missing": [
+    "Any follow-up audit or written finding that the 2023 problems were fixed",
+    "Whether the Health Department, CHRC, GOCPP and CSOSA knew about the county audit",
+    "What the Health Department contract buys"
+  ],
+  "would_close": [
+    "A county follow-up audit or memo saying the findings were rectified, OR written confirmation none exists",
+    "Health Department contract and the vetting done before it"
+  ],
+  "watch_items": [],
+  "requests": [
+    {
+      "title": "Request 1: Council / Office of Audits and Investigations follow-up",
+      "intro": "- Send to: Joseph Hamlin, Custodian of Records, County Council / Legislative Branch, jrhamlin@co.pg.md.us, 1301 McCormick Drive, 2nd Floor, Largo, MD 20774 (301-952-5279)\n- Copy (CC): CouncilMPIARequests@co.pg.md.us (the Council's records request inbox; the custodian copies it on every reply)\n- How: Email, or the county portal http://www.mypgc.us/mpia (save the confirmation number)\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: Damascus House audit follow-up\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. Any follow-up review, memo, correspondence, or corrective action plan about the May 2023 grant audit of Damascus House Community Development Corporation (also known as Damascus House Foundation, Inc.).\n2. Any record showing whether the audit findings were resolved, and any repayment requested or received.\n3. Any record showing the audit was shared with other county agencies or outside funders.\n\nTime period: May 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: Damascus House audit follow-up\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. Any record showing the audit was shared with other county agencies or outside funders.\n2. Any record showing whether the audit findings were resolved, and any repayment requested or received.\n3. Any follow-up review, memo, correspondence, or corrective action plan about the May 2023 grant audit of Damascus House Community Development Corporation (also known as Damascus House Foundation, Inc.).\n\nTime period: May 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request | Damascus House audit follow-up\n\nGood day,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following. I am asking for copies of the following:\n\n1. Any record showing whether the audit findings were resolved, and any repayment requested or received.\n2. Any record showing the audit was shared with other county agencies or outside funders.\n3. Any follow-up review, memo, correspondence, or corrective action plan about the May 2023 grant audit of Damascus House Community Development Corporation (also known as Damascus House Foundation, Inc.).\n\nTime period: May 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Request for public records about Damascus House audit follow-up\n\nTo the records custodian,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I am requesting the public records listed below:\n\n1. Any record showing the audit was shared with other county agencies or outside funders.\n2. Any follow-up review, memo, correspondence, or corrective action plan about the May 2023 grant audit of Damascus House Community Development Corporation (also known as Damascus House Foundation, Inc.).\n3. Any record showing whether the audit findings were resolved, and any repayment requested or received.\n\nTime period: May 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Records request (Maryland PIA): Damascus House audit follow-up\n\nDear Records Officer,\n\nI request copies of these records under the Maryland Public Information Act, General Provisions Article Section 4-101 and following:\n\n1. Any follow-up review, memo, correspondence, or corrective action plan about the May 2023 grant audit of Damascus House Community Development Corporation (also known as Damascus House Foundation, Inc.).\n2. Any record showing whether the audit findings were resolved, and any repayment requested or received.\n3. Any record showing the audit was shared with other county agencies or outside funders.\n\nTime period: May 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred. If it is easier, please send records on a rolling basis as they become available.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    },
+    {
+      "title": "Request 2: Health Department contract",
+      "intro": "- Send to: Cynthia Graves, Health Department Custodian, cdgraves@co.pg.md.us (301-883-7850); or the county Momentum system, Department of Health\n- How: Email, or the county portal http://www.mypgc.us/mpia (save the confirmation number)\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: Damascus House Health Department contract\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. Contracts, purchase orders, scopes of work, and invoices for payments to Damascus House Foundation / Damascus House Community Development Corporation in fiscal years 2024 through 2027.\n2. Any vendor or provider vetting records for this provider, including any check of county audit findings.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: Damascus House Health Department contract\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. Any vendor or provider vetting records for this provider, including any check of county audit findings.\n2. Contracts, purchase orders, scopes of work, and invoices for payments to Damascus House Foundation / Damascus House Community Development Corporation in fiscal years 2024 through 2027.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request | Damascus House Health Department contract\n\nGood day,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following. I am asking for copies of the following:\n\n1. Any vendor or provider vetting records for this provider, including any check of county audit findings.\n2. Contracts, purchase orders, scopes of work, and invoices for payments to Damascus House Foundation / Damascus House Community Development Corporation in fiscal years 2024 through 2027.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Request for public records about Damascus House Health Department contract\n\nTo the records custodian,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I am requesting the public records listed below:\n\n1. Any vendor or provider vetting records for this provider, including any check of county audit findings.\n2. Contracts, purchase orders, scopes of work, and invoices for payments to Damascus House Foundation / Damascus House Community Development Corporation in fiscal years 2024 through 2027.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Records request (Maryland PIA): Damascus House Health Department contract\n\nDear Records Officer,\n\nI request copies of these records under the Maryland Public Information Act, General Provisions Article Section 4-101 and following:\n\n1. Contracts, purchase orders, scopes of work, and invoices for payments to Damascus House Foundation / Damascus House Community Development Corporation in fiscal years 2024 through 2027.\n2. Any vendor or provider vetting records for this provider, including any check of county audit findings.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred. If it is easier, please send records on a rolling basis as they become available.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    },
+    {
+      "title": "Request 3: State CHRC grant review",
+      "intro": "- Send to: Maryland Community Health Resources Commission, Office of the Executive Director (Mark Luckner), mark.luckner@maryland.gov, 45 Calvert Street, Room 336, Annapolis, MD 21401 (410-260-6290). CHRC posts no separate records request contact; MDH's records office does not handle CHRC. [VERIFY: call 410-260-6290 and ask who handles Public Information Act requests before sending.]\n- How: Email or mail\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: CHRC grant to Damascus House CDC\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. The application, review scores, award letter, and grant agreement for the fiscal year 2025 CHRC grant to Damascus House CDC ('Expand Access to Health Care', $650,000).\n2. Progress reports and payment records for that grant.\n3. Any due diligence records, including any check of prior audits of the applicant.\n\nTime period: July 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: CHRC grant to Damascus House CDC\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. Any due diligence records, including any check of prior audits of the applicant.\n2. Progress reports and payment records for that grant.\n3. The application, review scores, award letter, and grant agreement for the fiscal year 2025 CHRC grant to Damascus House CDC ('Expand Access to Health Care', $650,000).\n\nTime period: July 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request | CHRC grant to Damascus House CDC\n\nGood day,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following. I am asking for copies of the following:\n\n1. Progress reports and payment records for that grant.\n2. Any due diligence records, including any check of prior audits of the applicant.\n3. The application, review scores, award letter, and grant agreement for the fiscal year 2025 CHRC grant to Damascus House CDC ('Expand Access to Health Care', $650,000).\n\nTime period: July 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Request for public records about CHRC grant to Damascus House CDC\n\nTo the records custodian,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I am requesting the public records listed below:\n\n1. Any due diligence records, including any check of prior audits of the applicant.\n2. The application, review scores, award letter, and grant agreement for the fiscal year 2025 CHRC grant to Damascus House CDC ('Expand Access to Health Care', $650,000).\n3. Progress reports and payment records for that grant.\n\nTime period: July 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Records request (Maryland PIA): CHRC grant to Damascus House CDC\n\nDear Records Officer,\n\nI request copies of these records under the Maryland Public Information Act, General Provisions Article Section 4-101 and following:\n\n1. The application, review scores, award letter, and grant agreement for the fiscal year 2025 CHRC grant to Damascus House CDC ('Expand Access to Health Care', $650,000).\n2. Progress reports and payment records for that grant.\n3. Any due diligence records, including any check of prior audits of the applicant.\n\nTime period: July 1, 2024 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred. If it is easier, please send records on a rolling basis as they become available.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    },
+    {
+      "title": "Request 4: CSOSA contract (federal)",
+      "intro": "- Send to: CSOSA FOIA Officer, foia@csosa.gov or www.foia.gov\n- How: www.foia.gov or email\n- Law: Freedom of Information Act",
+      "versions": {
+        "A": "```\nSubject: Freedom of Information Act request: CSOSA contract 9594CS23C0043\n\nFOIA Officer,\n\nUnder the Freedom of Information Act, 5 U.S.C. 552, I request copies of these records:\n\n1. The contract, statement of work, and modifications for contract 9594CS23C0043 with Damascus House Community Development Corp.\n2. Past performance or responsibility determination records for the award.\n3. Contractor performance evaluations (CPARS) for this contract, as releasable.\n\nTime period: September 2023 to the present.\n\nI request a fee waiver under 5 U.S.C. 552(a)(4)(A)(iii). Disclosure is in the public interest because it shows how federal funds are spent, and I will share the records with the public at no charge. If fees will exceed $50, please contact me first.\n\nIf any record is withheld, please cite the exemption and release all reasonably segregable portions.\n\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: CSOSA contract 9594CS23C0043\n\nHello,\n\nI am writing under the Freedom of Information Act, 5 U.S.C. 552 to request copies of these records:\n\n1. Contractor performance evaluations (CPARS) for this contract, as releasable.\n2. Past performance or responsibility determination records for the award.\n3. The contract, statement of work, and modifications for contract 9594CS23C0043 with Damascus House Community Development Corp.\n\nTime period: September 2023 to the present.\n\nI request a fee waiver under 5 U.S.C. 552(a)(4)(A)(iii). Disclosure is in the public interest because it shows how federal funds are spent, and I will share the records with the public at no charge. If fees will exceed $50, please contact me first.\n\nIf any record is withheld, please cite the exemption and release all reasonably segregable portions.\n\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: FOIA request | CSOSA contract 9594CS23C0043\n\nGood day,\n\nPlease treat this as a request under the Freedom of Information Act, 5 U.S.C. 552. I am asking for copies of the following:\n\n1. Past performance or responsibility determination records for the award.\n2. Contractor performance evaluations (CPARS) for this contract, as releasable.\n3. The contract, statement of work, and modifications for contract 9594CS23C0043 with Damascus House Community Development Corp.\n\nTime period: September 2023 to the present.\n\nI request a fee waiver under 5 U.S.C. 552(a)(4)(A)(iii). Disclosure is in the public interest because it shows how federal funds are spent, and I will share the records with the public at no charge. If fees will exceed $50, please contact me first.\n\nIf any record is withheld, please cite the exemption and release all reasonably segregable portions.\n\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Request for public records about CSOSA contract 9594CS23C0043\n\nTo the records custodian,\n\nUnder the Freedom of Information Act, 5 U.S.C. 552, I am requesting the public records listed below:\n\n1. Contractor performance evaluations (CPARS) for this contract, as releasable.\n2. The contract, statement of work, and modifications for contract 9594CS23C0043 with Damascus House Community Development Corp.\n3. Past performance or responsibility determination records for the award.\n\nTime period: September 2023 to the present.\n\nI request a fee waiver under 5 U.S.C. 552(a)(4)(A)(iii). Disclosure is in the public interest because it shows how federal funds are spent, and I will share the records with the public at no charge. If fees will exceed $50, please contact me first.\n\nIf any record is withheld, please cite the exemption and release all reasonably segregable portions.\n\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Records request (federal FOIA): CSOSA contract 9594CS23C0043\n\nDear Records Officer,\n\nI request copies of these records under the Freedom of Information Act, 5 U.S.C. 552:\n\n1. The contract, statement of work, and modifications for contract 9594CS23C0043 with Damascus House Community Development Corp.\n2. Past performance or responsibility determination records for the award.\n3. Contractor performance evaluations (CPARS) for this contract, as releasable.\n\nTime period: September 2023 to the present.\n\nI request a fee waiver under 5 U.S.C. 552(a)(4)(A)(iii). Disclosure is in the public interest because it shows how federal funds are spent, and I will share the records with the public at no charge. If fees will exceed $50, please contact me first.\n\nIf any record is withheld, please cite the exemption and release all reasonably segregable portions.\n\n[Your full name]\n[Email]  [Phone]\n[Date]\nIf it is easier, please send records on a rolling basis as they become available.\n```"
+      }
+    },
+    {
+      "title": "Request 5: Who approved and signed each payment",
+      "intro": "- Send to: Tia Screen, Finance Custodian, mpia-finance@co.pg.md.us, 1301 McCormick Drive, Suite 1100, Largo, MD 20774 (301-952-2540); copy to County Executive Custodian of Records, mpia-law@co.pg.md.us, 1301 McCormick Drive, Suite 4000, Largo, MD 20774\n- How: Email, or the county portal http://www.mypgc.us/mpia (save the confirmation number)\n- Why: Council votes show who approved the plan. These records show who actually released the money. No public record names them today.\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: who approved Damascus House payments\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. The payment request, voucher, or disbursement record for each payment to Damascus House Community Development Corporation (also known as Damascus House Foundation, Inc.), showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n2. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n3. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n4. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n\nTime period: May 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: approval and signature records for Damascus House payments\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n2. The payment request, voucher, or disbursement record for each payment to Damascus House Community Development Corporation (also known as Damascus House Foundation, Inc.), showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n3. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n4. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n\nTime period: May 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request: payment authorization records, Damascus House payments\n\nGood afternoon,\n\nAs a Maryland resident, I am requesting the following records under the Maryland Public Information Act (General Provisions Article Section 4-101 and following):\n\n1. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n2. The payment request, voucher, or disbursement record for each payment to Damascus House Community Development Corporation (also known as Damascus House Foundation, Inc.), showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n3. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n4. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n\nTime period: May 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Records request under the Maryland PIA: Damascus House payments sign-offs\n\nDear Records Custodian,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following, for copies of these records:\n\n1. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n2. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n3. The payment request, voucher, or disbursement record for each payment to Damascus House Community Development Corporation (also known as Damascus House Foundation, Inc.), showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n4. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n\nTime period: May 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Request for public records: approvals behind Damascus House payments\n\nGreetings,\n\nUnder the Maryland Public Information Act (General Provisions Article Section 4-101 and following), I ask for copies of the following public records:\n\n1. The payment request, voucher, or disbursement record for each payment to Damascus House Community Development Corporation (also known as Damascus House Foundation, Inc.), showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n2. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n3. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n4. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n\nTime period: May 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    }
+  ],
+  "follow_up": "```\nSubject: Follow-up: Public Information Act request sent [date]\n\nDear Custodian of Records,\n\nOn [date] I sent a Maryland Public Information Act request for [short description] (copy below). More than 30 days have passed and I have not received the records or a written explanation. Under General Provisions Article Section 4-203, please send the records or tell me in writing when they will be provided and why. Thank you.\n\n[Your full name]  [Email]  [Phone]\n```",
+  "sources": [
+    {
+      "id": "damascus-audit-2023",
+      "title": "Grant audit of Damascus House Community Development Corp, final report",
+      "publisher": "County Council Office of Audits and Investigations",
+      "date": "2023-05",
+      "url": "https://pgccouncil.us/374/Reports-Issued",
+      "label": "verified",
+      "saved_copy": "/pg-county/documents/9120_May-2023_Grant-Audit_Damascus-House-Community-Development-Corp_Final-Report.pdf",
+      "bytes": 485849
+    },
+    {
+      "title": "County Spending Information, FY2026",
+      "publisher": "Prince George's County open data",
+      "url": "https://data.princegeorgescountymd.gov/d/axtq-y5nt",
+      "label": "verified",
+      "note": "Payments by payee. No payment dates.",
+      "id": "county-spending-fy2026"
+    },
+    {
+      "id": "md-payments",
+      "title": "State of Maryland Payments Data",
+      "publisher": "Maryland open data",
+      "url": "https://opendata.maryland.gov/d/7syw-q4cy",
+      "label": "verified"
+    },
+    {
+      "id": "md-grants",
+      "title": "State of Maryland Grant and Loan Data",
+      "publisher": "Maryland open data",
+      "url": "https://opendata.maryland.gov/d/absk-avps",
+      "label": "verified"
+    },
+    {
+      "id": "usaspending-damascus",
+      "title": "Federal awards: CSOSA contract 9594CS23C0043 and DOJ grant 15PBJA22GG01770SCAX",
+      "publisher": "USAspending.gov",
+      "url": "https://www.usaspending.gov",
+      "link_needed": true,
+      "label": "verified",
+      "note": "Search either award ID."
+    },
+    {
+      "title": "SAM.gov exclusions search",
+      "publisher": "U.S. General Services Administration",
+      "url": "https://sam.gov",
+      "label": "verified",
+      "id": "sam-exclusions"
+    },
+    {
+      "title": "Maryland Business Express entity search (SDAT)",
+      "publisher": "Maryland State Department of Assessments and Taxation",
+      "url": "https://egov.maryland.gov/BusinessExpress/EntitySearch",
+      "label": "verified",
+      "note": "Search by the entity ID given on the page.",
+      "id": "sdat-search"
+    },
+    {
+      "id": "cfr-200-410",
+      "title": "2 CFR 200.410: Collection of unallowable costs (federal grants)",
+      "publisher": "Electronic Code of Federal Regulations",
+      "url": "https://www.ecfr.gov/current/title-2/subtitle-A/chapter-II/part-200/subpart-E/subject-group-ECFRea20080eff2ea53/section-200.410",
+      "label": "verified",
+      "note": "Unallowable costs paid under a federal award must be refunded with interest."
+    },
+    {
+      "id": "our-math-damascus",
+      "title": "Our math: $7,691,250.90 paid since the audit",
+      "publisher": "Maryland Watch",
+      "label": "our-math",
+      "note": "County $81,675 + state payments $485,300 + federal CSOSA outlays $7,124,275.90. Payments only. The $650,000 CHRC award may overlap state payments, so it is left out."
+    }
+  ],
+  "related": [],
+  "impact": {
+    "affects": [
+      "People coming home from incarceration who depend on Damascus House for housing and services.",
+      "County, state and federal taxpayers. Public money kept coming after county auditors recommended pausing county grants until the problems were fixed.",
+      "Other reentry groups that compete for the same grants."
+    ],
+    "at_stake": [
+      {
+        "amount": 7691250.9,
+        "label": "our-math",
+        "what": "Paid since the May 2023 audit: county $81,675, state $485,300, federal CSOSA contract outlays $7,124,275.90."
+      }
+    ],
+    "recover": [
+      {
+        "who": "Prince George's County (Health Department)",
+        "how": "Under the contract's own terms, if the records show services weren't delivered as agreed. The contract is one of the records we're asking for."
+      },
+      {
+        "who": "State agencies (GOCPP, Maryland Department of Health, CHRC)",
+        "how": "Under each grant agreement, if the money wasn't spent as agreed."
+      },
+      {
+        "who": "Federal agencies (CSOSA, U.S. Department of Justice)",
+        "how": "For the $745,739 DOJ grant, federal rules require refunds of costs found unallowable (2 CFR 200.410). The CSOSA money is a contract, so its own terms control."
+      }
+    ],
+    "before_recovery": "A written finding from county auditors that the 2023 problems were fixed, or that they weren't. Without that, no one can say whether anything should come back.",
+    "note_all": "Nothing here says anyone owes money. It shows what is at stake if the paperwork never comes, and who has the power to ask for money back if the records show it wasn't spent as agreed."
+  },
+  "timeline": [
+    {
+      "date": "FY2026",
+      "text": "The county pays Damascus House $81,675 for Health Department contract services.",
+      "source": "county-spending-fy2026",
+      "label": "verified"
+    },
+    {
+      "date": "FY2025",
+      "text": "The state CHRC awards Damascus House a $650,000 grant.",
+      "source": "md-grants",
+      "label": "verified"
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Maryland Watch finds no public follow-up audit or written finding that the 2023 problems were fixed.",
+      "source": "damascus-audit-2023",
+      "label": "our-finding"
+    },
+    {
+      "date": "2023-09-30",
+      "text": "A federal CSOSA contract with Damascus House starts. Award: $13,065,725.55 through Sept. 29, 2027.",
+      "source": "usaspending-damascus",
+      "label": "verified"
+    },
+    {
+      "date": "2023-05",
+      "text": "County Council auditors finish a grant audit of Damascus House and recommend pausing county grants until the problems are fixed.",
+      "source": "damascus-audit-2023",
+      "label": "verified"
+    }
+  ]
+}

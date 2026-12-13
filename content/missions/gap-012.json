@@ -1,0 +1,262 @@
+{
+  "id": "gap-012",
+  "title": "$3.4 million in county money to Joan's House with no public accounting, and an audit that wasn't ready",
+  "county": "pg-county",
+  "what_is_missing": "The county paid Joan's House $3.4 million over three fiscal years (FY2024 to FY2026). Its 2025 tax return shows $2.55 million in government grants, $2.4 million still in the bank at year end, and financial statements that no outside accountant audited or reviewed. An audit expected at an October 2026 Council meeting was not ready (news: The Banner). Where did the money go, and why is so much unspent?",
+  "open_since": "2023-07-01",
+  "open_since_label": "FY2024 (first county payment)",
+  "who_can_close": [
+    {
+      "slug": "county-council",
+      "name": "Prince George's County Council"
+    },
+    {
+      "slug": "county-office-of-audits-and-investigations",
+      "name": "County Council Office of Audits and Investigations"
+    },
+    {
+      "slug": "county-executive",
+      "name": "Prince George's County Executive"
+    }
+  ],
+  "legal_power": "Council grant assurances require grantees to account for funds; local impact plan CR-005-2025 lists Joan's House at $2,000,000 a year",
+  "fix": "Publish the Joan's House audit and a line-by-line accounting of county funds",
+  "their_side": "Councilmember Burroughs said Joan's House hired an outside firm to conduct an independent audit (news: The Banner). Joan's House told 7News it welcomes transparency and an independent review of its use of public funds (news: WJLA). We have not yet asked Joan's House for comment directly.",
+  "dollars": 3404000,
+  "dollars_label": "verified",
+  "status": "open",
+  "last_checked": "2026-12-13",
+  "watch": "Joan's House outside audit",
+  "benefit_ledger": {
+    "people_get": "Youth academy, scholarships ($81,000 in 2025), lawn care program, trips; counts unknown; mission task",
+    "county_gets": "unknown; mission task",
+    "org_gets": "County $900K FY2024, $2.0M LDC FY2025, $504K FY2026; 2025 990: $2,552,000 government grants, $2,412,017 cash at year end",
+    "who_pays": "County taxpayers (Council grants, MGM local impact money, project charges)"
+  },
+  "short_name": "Joan's House",
+  "slug": "joans-house",
+  "path": "/pg-county/missions/joans-house/",
+  "public": true,
+  "their_side_status": "statement",
+  "nobody_charged": true,
+  "steps": "**Step 1. Take the mission.** Sign up (the Join button) and pick this mission. We email you to confirm the mission is yours and give you your letter: A, B, C, D or E. Don't send anything until that email arrives, so two people don't send the same version.\n\n**Step 2. Read (10 minutes).** Read \"What we already checked\" and \"What would close this gap.\" Don't redo work that's already done.\n\n**Step 3. Send YOUR version of every records request, in the order listed.** Use the version marked with your letter. Fill in the [brackets]. You can change the wording, but keep the list of records and the law line. **BCC MarylandWatch@proton.me on every email you send.** That's how we confirm it went out and the date the 30-day clock started. The \"Open in email\" button adds the BCC for you. If you copy the letter instead, add the BCC yourself. If you file through the county's online portal instead of email, forward us the confirmation email. Save any confirmation or tracking number.\n\n**If they quote a fee over $50 or deny the fee waiver: don't pay.** Forward the fee letter to MarylandWatch@proton.me the same day. We'll help you narrow the request or appeal the fee before the payment date in their letter. Never let a request close because of a fee: reply before their deadline, even if it's only to say you're narrowing it.\n\n**Step 4. If we ask you: send the request for comment.** The first Gap Closer whose records requests reach us by BCC gets the request for comment from us by email. Only that one person sends it, so no one gets flooded. Send it from your email as written, and BCC MarylandWatch@proton.me. If you can't send it within 5 days, tell us and it passes to the next person.\n\n**Step 5. Day 10 (working days): check for a delay notice.** Forward anything you got to MarylandWatch@proton.me. If nothing came, tell us that too.\n\n**Step 6. Day 30: the answer is due.** No answer? On day 31 send the follow-up letter below, and BCC us. No answer by day 45? Contact Maryland's Public Access Ombudsman (free), and BCC us on that too.\n\n**Step 7. Send us everything that comes back.** Forward every reply and attachment to MarylandWatch@proton.me exactly as you got it. Don't edit or crop anything. Tell us which \"What would close this gap\" item it answers. We check it, compare it with the other senders' results, and mark your step Done.\n\n**Ground rules.** Your request goes out in your own name and may become public. Use your version of the template, and BCC MarylandWatch@proton.me on everything you send. You can change the wording, but keep the list of records and the law line. Keep it to questions. Contact public offices and public servants, and people or groups that received public money or handle public assets, at their work or business address. Never contact anyone at home. This is public work: you can post what you get. Please also send a copy to MarylandWatch@proton.me so we can check it and update the record.",
+  "checked": [
+    "County payments: FY2024 $900,000 ($300K community action + $600K local impact); FY2025 $2,000,000 local impact; FY2026 $504,000 community action = $3,404,000 (county Spending Information)",
+    "Local impact plan CR-005-2025 (adopted Feb. 18, 2025) lists Joan's House at $2,000,000 a year for FY2025 to FY2027. The FY2025 payment matches it. Joan's House is not in the newer plan, CR-019-2026.",
+    "IRS: EIN 92-3681949; recognized June 2023. 2025 Form 990: $2,552,000 government grants; $2,412,017 cash at year end; $762,307 contract fees; $205,380 travel; $106,277 conferences; books not audited or reviewed; 990 not given to board; Part V 1c 'No'",
+    "SDAT: Joan's House, Inc. D23960651 (active). No state court cases. No SAM exclusion.",
+    "News (leads): audit firm needed more time, Oct 2026 (Banner); Burroughs denies wrongdoing, welcomes audit (WUSA9)"
+  ],
+  "missing": [
+    "Grant applications, scopes, and reports for each payment",
+    "Who decided each award, and when",
+    "The promised audit"
+  ],
+  "would_close": [
+    "The audit report, published",
+    "Award files showing purpose, scoring and reports for every payment"
+  ],
+  "watch_items": [
+    "Joan's House audit (promised Oct 2026). Pull the day it is released."
+  ],
+  "requests": [
+    {
+      "title": "Request 1: Council grant files",
+      "intro": "- Send to: Joseph Hamlin, Custodian of Records, County Council / Legislative Branch, jrhamlin@co.pg.md.us, 1301 McCormick Drive, 2nd Floor, Largo, MD 20774 (301-952-5279)\n- Copy (CC): CouncilMPIARequests@co.pg.md.us (the Council's records request inbox; the custodian copies it on every reply)\n- How: Email, or the county portal http://www.mypgc.us/mpia (save the confirmation number)\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: Joan's House grant files\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. Grant applications, award letters, scopes of work, grant agreements, and final or interim reports for every Council grant (community action, discretionary, non-departmental) to Joan's House, Inc.\n2. Records showing who recommended or approved each award.\n3. Any audit, review, engagement letter, or correspondence about an audit of Joan's House, including the firm hired and the due date.\n\nTime period: April 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: Joan's House grant files\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. Any audit, review, engagement letter, or correspondence about an audit of Joan's House, including the firm hired and the due date.\n2. Records showing who recommended or approved each award.\n3. Grant applications, award letters, scopes of work, grant agreements, and final or interim reports for every Council grant (community action, discretionary, non-departmental) to Joan's House, Inc.\n\nTime period: April 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request | Joan's House grant files\n\nGood day,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following. I am asking for copies of the following:\n\n1. Records showing who recommended or approved each award.\n2. Any audit, review, engagement letter, or correspondence about an audit of Joan's House, including the firm hired and the due date.\n3. Grant applications, award letters, scopes of work, grant agreements, and final or interim reports for every Council grant (community action, discretionary, non-departmental) to Joan's House, Inc.\n\nTime period: April 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Request for public records about Joan's House grant files\n\nTo the records custodian,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I am requesting the public records listed below:\n\n1. Any audit, review, engagement letter, or correspondence about an audit of Joan's House, including the firm hired and the due date.\n2. Grant applications, award letters, scopes of work, grant agreements, and final or interim reports for every Council grant (community action, discretionary, non-departmental) to Joan's House, Inc.\n3. Records showing who recommended or approved each award.\n\nTime period: April 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Records request (Maryland PIA): Joan's House grant files\n\nDear Records Officer,\n\nI request copies of these records under the Maryland Public Information Act, General Provisions Article Section 4-101 and following:\n\n1. Grant applications, award letters, scopes of work, grant agreements, and final or interim reports for every Council grant (community action, discretionary, non-departmental) to Joan's House, Inc.\n2. Records showing who recommended or approved each award.\n3. Any audit, review, engagement letter, or correspondence about an audit of Joan's House, including the firm hired and the due date.\n\nTime period: April 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred. If it is easier, please send records on a rolling basis as they become available.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    },
+    {
+      "title": "Request 2: LDC / local impact files",
+      "intro": "- Send to: County Executive Custodian of Records, mpia-law@co.pg.md.us, 1301 McCormick Drive, Suite 4000, Largo, MD 20774\n- How: Email, or the county portal http://www.mypgc.us/mpia (save the confirmation number)\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: Joan's House local impact grant files\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. Applications, Local Development Council review records, award letters, agreements and reports for local impact (MGM) funds paid to Joan's House, Inc., including $600,000 in FY2024 and $2,000,000 in FY2025.\n2. Payment requests and invoices supporting those payments.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: Joan's House local impact grant files\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. Payment requests and invoices supporting those payments.\n2. Applications, Local Development Council review records, award letters, agreements and reports for local impact (MGM) funds paid to Joan's House, Inc., including $600,000 in FY2024 and $2,000,000 in FY2025.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request | Joan's House local impact grant files\n\nGood day,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following. I am asking for copies of the following:\n\n1. Payment requests and invoices supporting those payments.\n2. Applications, Local Development Council review records, award letters, agreements and reports for local impact (MGM) funds paid to Joan's House, Inc., including $600,000 in FY2024 and $2,000,000 in FY2025.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Request for public records about Joan's House local impact grant files\n\nTo the records custodian,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I am requesting the public records listed below:\n\n1. Payment requests and invoices supporting those payments.\n2. Applications, Local Development Council review records, award letters, agreements and reports for local impact (MGM) funds paid to Joan's House, Inc., including $600,000 in FY2024 and $2,000,000 in FY2025.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Records request (Maryland PIA): Joan's House local impact grant files\n\nDear Records Officer,\n\nI request copies of these records under the Maryland Public Information Act, General Provisions Article Section 4-101 and following:\n\n1. Applications, Local Development Council review records, award letters, agreements and reports for local impact (MGM) funds paid to Joan's House, Inc., including $600,000 in FY2024 and $2,000,000 in FY2025.\n2. Payment requests and invoices supporting those payments.\n\nTime period: July 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded and spent, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred. If it is easier, please send records on a rolling basis as they become available.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    },
+    {
+      "title": "Request 3: Who approved and signed each payment",
+      "intro": "- Send to: Tia Screen, Finance Custodian, mpia-finance@co.pg.md.us, 1301 McCormick Drive, Suite 1100, Largo, MD 20774 (301-952-2540); copy to County Executive Custodian of Records, mpia-law@co.pg.md.us, 1301 McCormick Drive, Suite 4000, Largo, MD 20774; and Joseph Hamlin, Custodian of Records, County Council / Legislative Branch, jrhamlin@co.pg.md.us (Council grants are paid through the Council grants office)\n- How: Email, or the county portal http://www.mypgc.us/mpia (save the confirmation number)\n- Why: Council votes show who approved the plan. These records show who actually released the money. No public record names them today.\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: who approved Joan's House payments\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. The payment request, voucher, or disbursement record for each payment to Joan's House, Inc., showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n2. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n3. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n4. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n\nTime period: April 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: approval and signature records for Joan's House payments\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n2. The payment request, voucher, or disbursement record for each payment to Joan's House, Inc., showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n3. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n4. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n\nTime period: April 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request: payment authorization records, Joan's House payments\n\nGood afternoon,\n\nAs a Maryland resident, I am requesting the following records under the Maryland Public Information Act (General Provisions Article Section 4-101 and following):\n\n1. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n2. The payment request, voucher, or disbursement record for each payment to Joan's House, Inc., showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n3. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n4. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n\nTime period: April 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Records request under the Maryland PIA: Joan's House payments sign-offs\n\nDear Records Custodian,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following, for copies of these records:\n\n1. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n2. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n3. The payment request, voucher, or disbursement record for each payment to Joan's House, Inc., showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n4. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n\nTime period: April 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Request for public records: approvals behind Joan's House payments\n\nGreetings,\n\nUnder the Maryland Public Information Act (General Provisions Article Section 4-101 and following), I ask for copies of the following public records:\n\n1. The payment request, voucher, or disbursement record for each payment to Joan's House, Inc., showing who requested, who approved, and who signed or electronically released each payment, with dates and amounts.\n2. Any record showing the county checked required reports, audit findings, or grant conditions before each payment was released.\n3. Any policy or delegation of authority that says which officials may approve a grant payment of that size.\n4. The grant agreement, contract, or award letter behind each payment, including the name and title of the county official who signed it.\n\nTime period: April 1, 2023 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was approved and paid, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    },
+    {
+      "title": "Request 4: District 8 FY2026 grant list (the only district list not posted)",
+      "intro": "- Send to: Joseph Hamlin, Custodian of Records, County Council / Legislative Branch, jrhamlin@co.pg.md.us, 1301 McCormick Drive, 2nd Floor, Largo, MD 20774 (301-952-5279)\n- Copy (CC): CouncilMPIARequests@co.pg.md.us (the Council's records request inbox; the custodian copies it on every reply); copy PGCcouncilgrants@co.pg.md.us\n- Why: As of Dec 12, 2026, pgccouncil.us/321 posts FY2026 lists for 10 of 11 Council offices. District 8 is missing. Checked: Council site search, the grants system public page, Google. Not found.\n- Law: Maryland Public Information Act (general information, not legal advice)",
+      "versions": {
+        "A": "```\nSubject: Maryland Public Information Act request: District 8 FY2026 grant list\n\nDear Custodian of Records,\n\nUnder the Maryland Public Information Act, General Provisions Article Section 4-101 and following, I request copies of these public records:\n\n1. The FY2026 Special Appropriation Grant award summary for Council District 8 (as of June 30, 2026), the same summary the Council posts for every other district at pgccouncil.us/321.\n2. Award letters and grant agreements for each FY2026 District 8 Special Appropriation Grant, including any to Joan's House, Inc.\n3. Records showing which Council member or office recommended the FY2026 $1,000,000 discretionary grant paid to Everfourward Foundation Inc., and the grant agreement.\n4. Any policy or record showing who decides awards from the FY2026 Non-Departmental Discretionary Fund (the $1,000,000 list posted at pgccouncil.us/562).\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "B": "```\nSubject: Public records request: FY2026 District 8 Special Appropriation Grants\n\nHello,\n\nI am writing under the Maryland Public Information Act, General Provisions Article Section 4-101 and following to request copies of these records:\n\n1. Award letters and grant agreements for each FY2026 District 8 Special Appropriation Grant, including any to Joan's House, Inc.\n2. The FY2026 Special Appropriation Grant award summary for Council District 8 (as of June 30, 2026), the same summary the Council posts for every other district at pgccouncil.us/321.\n3. Any policy or record showing who decides awards from the FY2026 Non-Departmental Discretionary Fund (the $1,000,000 list posted at pgccouncil.us/562).\n4. Records showing which Council member or office recommended the FY2026 $1,000,000 discretionary grant paid to Everfourward Foundation Inc., and the grant agreement.\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "C": "```\nSubject: MPIA request: missing District 8 FY2026 grant summary\n\nGood afternoon,\n\nAs a Maryland resident, I am requesting the following records under the Maryland Public Information Act (General Provisions Article Section 4-101 and following):\n\n1. Any policy or record showing who decides awards from the FY2026 Non-Departmental Discretionary Fund (the $1,000,000 list posted at pgccouncil.us/562).\n2. The FY2026 Special Appropriation Grant award summary for Council District 8 (as of June 30, 2026), the same summary the Council posts for every other district at pgccouncil.us/321.\n3. Award letters and grant agreements for each FY2026 District 8 Special Appropriation Grant, including any to Joan's House, Inc.\n4. Records showing which Council member or office recommended the FY2026 $1,000,000 discretionary grant paid to Everfourward Foundation Inc., and the grant agreement.\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "D": "```\nSubject: Records request under the Maryland PIA: FY2026 Council grant decisions\n\nDear Records Custodian,\n\nPlease treat this as a request under the Maryland Public Information Act, General Provisions Article Section 4-101 and following, for copies of these records:\n\n1. Records showing which Council member or office recommended the FY2026 $1,000,000 discretionary grant paid to Everfourward Foundation Inc., and the grant agreement.\n2. Any policy or record showing who decides awards from the FY2026 Non-Departmental Discretionary Fund (the $1,000,000 list posted at pgccouncil.us/562).\n3. The FY2026 Special Appropriation Grant award summary for Council District 8 (as of June 30, 2026), the same summary the Council posts for every other district at pgccouncil.us/321.\n4. Award letters and grant agreements for each FY2026 District 8 Special Appropriation Grant, including any to Joan's House, Inc.\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```",
+        "E": "```\nSubject: Request for public records: District 8 grants, FY2026\n\nGreetings,\n\nUnder the Maryland Public Information Act (General Provisions Article Section 4-101 and following), I ask for copies of the following public records:\n\n1. The FY2026 Special Appropriation Grant award summary for Council District 8 (as of June 30, 2026), the same summary the Council posts for every other district at pgccouncil.us/321.\n2. Any policy or record showing who decides awards from the FY2026 Non-Departmental Discretionary Fund (the $1,000,000 list posted at pgccouncil.us/562).\n3. Records showing which Council member or office recommended the FY2026 $1,000,000 discretionary grant paid to Everfourward Foundation Inc., and the grant agreement.\n4. Award letters and grant agreements for each FY2026 District 8 Special Appropriation Grant, including any to Joan's House, Inc.\n\nTime period: July 1, 2025 to the present.\n\nFee waiver: I request a waiver of fees under General Provisions Article Section 4-206(e). These records concern how public money was awarded, and I will make them available to the public at no charge. If any fees will exceed $50, please tell me the estimate before processing.\n\nIf you withhold any record or part of a record, please identify it, cite the specific exemption, and release every part that can reasonably be separated. If your office does not hold some of these records, please tell me which agency does.\n\nElectronic copies by email are preferred.\n\nThank you,\n[Your full name]\n[Email]  [Phone]\n[Date]\n```"
+      }
+    }
+  ],
+  "follow_up": "```\nSubject: Follow-up: Public Information Act request sent [date]\n\nDear Custodian of Records,\n\nOn [date] I sent a Maryland Public Information Act request for [short description] (copy below). More than 30 days have passed and I have not received the records or a written explanation. Under General Provisions Article Section 4-203, please send the records or tell me in writing when they will be provided and why. Thank you.\n\n[Your full name]  [Email]  [Phone]\n```",
+  "sources": [
+    {
+      "title": "CR-005-2025: Local Impact Grant multiyear plan, FY2025 to FY2027 (adopted Feb. 18, 2025)",
+      "publisher": "Prince George's County Council (Legistar)",
+      "date": "2025-02-18",
+      "url": "https://princegeorgescountymd.legistar.com/LegislationDetail.aspx?ID=7105094&GUID=5B24BCEB-4C06-4B40-ADD9-34D4BE371B19",
+      "label": "verified",
+      "note": "Legistar record checked Dec 12, 2026: adopted.",
+      "id": "cr005-2025",
+      "saved_copy": "/pg-county/documents/CR-005-2025---signed-pdf-with-attachent.pdf",
+      "bytes": 1009834
+    },
+    {
+      "title": "County Spending Information, FY2024",
+      "publisher": "Prince George's County open data",
+      "url": "https://data.princegeorgescountymd.gov/d/f7ji-kggf",
+      "label": "verified",
+      "note": "Payments by payee. No payment dates.",
+      "id": "county-spending-fy2024"
+    },
+    {
+      "title": "County Spending Information, FY2025",
+      "publisher": "Prince George's County open data",
+      "url": "https://data.princegeorgescountymd.gov/d/5aqg-y7tm",
+      "label": "verified",
+      "note": "Payments by payee. No payment dates.",
+      "id": "county-spending-fy2025"
+    },
+    {
+      "title": "County Spending Information, FY2026",
+      "publisher": "Prince George's County open data",
+      "url": "https://data.princegeorgescountymd.gov/d/axtq-y5nt",
+      "label": "verified",
+      "note": "Payments by payee. No payment dates.",
+      "id": "county-spending-fy2026"
+    },
+    {
+      "id": "joans-990",
+      "title": "Joan's House Inc, Form 990 filings (EIN 92-3681949)",
+      "publisher": "IRS e-file data via ProPublica Nonprofit Explorer",
+      "url": "https://projects.propublica.org/nonprofits/organizations/923681949",
+      "label": "verified"
+    },
+    {
+      "title": "Maryland Business Express entity search (SDAT)",
+      "publisher": "Maryland State Department of Assessments and Taxation",
+      "url": "https://egov.maryland.gov/BusinessExpress/EntitySearch",
+      "label": "verified",
+      "note": "Search by the entity ID given on the page.",
+      "id": "sdat-search"
+    },
+    {
+      "id": "news-banner-audit-delay",
+      "title": "Joan's House audit firm needed more time (Oct 20, 2026 Council meeting)",
+      "publisher": "The Banner",
+      "date": "2026-10",
+      "link_needed": true,
+      "label": "news",
+      "url": "https://www.thebanner.com/politics-power/local-government/nonprofit-joans-house-audit-55NLTZOA4FB4ZOGSUHLH4MWLTM/"
+    },
+    {
+      "id": "news-wusa9-investigate",
+      "title": "Council members Ivey and Harrison call for independent audits of Community on the Frontline and Joan's House",
+      "publisher": "The Banner",
+      "date": "2026-10",
+      "link_needed": true,
+      "label": "news",
+      "url": "https://www.thebanner.com/politics-power/local-government/community-on-the-frontline-audit-N5Q2OCR52BACNJNYBY6HSQ5G3Y/"
+    },
+    {
+      "id": "wjla-audit-demands",
+      "title": "Prince George's County Council members demand audits of 2 nonprofits (includes Joan's House response)",
+      "publisher": "WJLA 7News",
+      "url": "https://wjla.com/news/local/prince-georges-county-council-members-demand-audits-of-2-nonprofits-jolene-ivey-sydney-harrison-community-on-the-frontline-joans-house",
+      "label": "news"
+    }
+  ],
+  "related": [],
+  "impact": {
+    "affects": [
+      "Young people in Joan's House programs (youth academy, scholarships, lawn care, trips).",
+      "District 8 residents. This money was meant for their community.",
+      "County taxpayers. $3,404,000 left the county with no public accounting."
+    ],
+    "at_stake": [
+      {
+        "amount": 3404000,
+        "label": "verified",
+        "what": "County payments FY2024 to FY2026 with no public accounting."
+      },
+      {
+        "amount": 2412017,
+        "label": "verified",
+        "what": "Cash Joan's House reported holding at the end of 2025 (2025 Form 990). Some of it may be unspent public money. Only the grant records can say."
+      }
+    ],
+    "recover": [
+      {
+        "who": "County Council (community action and discretionary grants)",
+        "how": "Under the grant agreement and the Council's grant rules, if the money wasn't spent on the approved purpose or is unspent."
+      },
+      {
+        "who": "County Executive (local impact money)",
+        "how": "Under the local impact grant agreement, on the same terms."
+      }
+    ],
+    "before_recovery": "The outside audit, published, and the award files for every payment.",
+    "note_all": "Nothing here says anyone owes money. It shows what is at stake if the paperwork never comes, and who has the power to ask for money back if the records show it wasn't spent as agreed."
+  },
+  "timeline": [
+    {
+      "date": "FY2026",
+      "text": "The county pays Joan's House $504,000 in community action money.",
+      "source": "county-spending-fy2026",
+      "label": "verified"
+    },
+    {
+      "date": "FY2025",
+      "text": "The county pays Joan's House $2,000,000 in local impact money, matching CR-005-2025.",
+      "source": "county-spending-fy2025",
+      "label": "verified"
+    },
+    {
+      "date": "FY2024",
+      "text": "The county pays Joan's House $900,000 ($300,000 community action, $600,000 local impact).",
+      "source": "county-spending-fy2024",
+      "label": "verified"
+    },
+    {
+      "date": "2026-10",
+      "text": "News reports say the audit firm needed more time and a presentation was given instead of an audit.",
+      "source": "news-banner-audit-delay",
+      "label": "news"
+    },
+    {
+      "date": "2026-10",
+      "text": "News reports say Council members Ivey and Harrison called for independent audits of Joan's House and Community on the Frontline. Harrison also asked the State Prosecutor to look into the Council's grant funding. Joan's House said it welcomes an independent review.",
+      "source": "news-wusa9-investigate",
+      "label": "news"
+    },
+    {
+      "date": "2025-02-18",
+      "text": "The Council adopts CR-005-2025, a local impact plan that lists Joan's House at $2,000,000 a year for FY2025 to FY2027.",
+      "source": "cr005-2025",
+      "label": "verified"
+    },
+    {
+      "date": "2023-06",
+      "text": "The IRS recognizes Joan's House as tax exempt.",
+      "source": "joans-990",
+      "label": "verified"
+    }
+  ]
+}

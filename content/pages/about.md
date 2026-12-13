@@ -21,7 +21,7 @@ We track public money and the paperwork behind it. PG County Watch is our first 
 ## Our rules
 
 - Questions, not accusations. We don't call anyone corrupt or criminal unless a court, prosecutor, auditor or ethics board has found it.
-- Where nobody has been charged, we say so.
+- We ask for records. We don't accuse anyone. When a news outlet or a public office says something about charges or wrongdoing, we quote it and name the source.
 - Every gap shows who can close it and their side, including the date we asked.
 - A gap closes only when the paperwork is in hand.
 - We don't publish private people's names from court files, campaign donor lists or payment records.
