@@ -62,6 +62,29 @@ def qr_svg(url):
     s = q.svg_inline(scale=3, border=2, dark="#0B0C0C")
     return s
 
+EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+PURPOSE_SIGNOFF = "Asks for the records that show who approved and released each payment."
+PURPOSES = {  # one plain line per request, shown on the public page and sent with the letters data
+    ("edward-charles-foundation", 1): "Asks for the foundation's accounting, any money it returned, and the scope and due date of the county audit.",
+    ("cr-060", 1): "Asks for the Local Development Council's votes, minutes and advice on the CR-060 plan, and the three grant files.",
+    ("damascus-house", 1): "Asks the County Council whether the 2023 audit findings were ever followed up or fixed.",
+    ("damascus-house", 2): "Asks the Health Department for its contracts and payments with Damascus House, and any vetting done first.",
+    ("damascus-house", 3): "Asks the state for its health grant file, progress reports, and any check of past audits.",
+    ("damascus-house", 4): "Asks the federal agency CSOSA for its contract with Damascus House and its performance reviews.",
+    ("joans-house", 1): "Asks the County Council for Joan's House grant files, who approved each award, and where the audit stands.",
+    ("joans-house", 2): "Asks for the local impact grant files and invoices behind the payments to Joan's House.",
+    ("joans-house", 4): "Asks the County Council for the one FY2026 district grant list that is not posted: District 8.",
+    ("second-district-cdc", 1): "Asks for the local impact grant files, fund rules and spending reports for Second District CDC.",
+    ("second-district-cdc", 2): "Asks the County Council for its grant files on Second District CDC and who recommended each award.",
+    ("adullam", 1): "Asks for the files behind each FY2026 payment to Adullam Church, and what authorized each one.",
+}
+
+
+def _split_letter(text):
+    t = re.sub(r"^```\w*\n?|\n?```\s*$", "", (text or "").strip())
+    sm = re.match(r"Subject:\s*(.*)\n+", t)
+    return {"subject": sm[1].strip(), "body": t[sm.end():]} if sm else {"subject": "", "body": t}
+
 
 class Site:
     def __init__(self, sources, out, preview):
@@ -149,8 +172,10 @@ class Site:
     def card(self, m):
         d = days_since(m["open_since"], self.today)
         draft = ' <span class="chip chip-news">Draft</span>' if m.get("_draft") else ""
+        v = float(m["dollars"])
+        short = f"${v/1e6:.1f} million" if v >= 1e6 else money(v)
         return f"""<li class="card"><p class="eyebrow">{E(m['short_name'])}</p>
-<span class="chip chip-open">Open gap</span>{draft}
+<p class="quick"><span class="chip chip-open">Open gap</span>{draft} <span class="chip chip-money">{E(short)}</span> <span class="chip chip-days"><span class="num" data-open-since="{E(str(m['open_since']))}">{d:,}</span> days open</span></p>
 <h3><a href="{m['path']}">{E(m['title'])}</a></h3>
 <p class="money num">{money(m['dollars'])}</p>{chip(m['dollars_label'])}
 <p class="facts"><span><strong class="num" data-open-since="{E(str(m['open_since']))}">{d:,}</strong> days open</span>
@@ -186,31 +211,62 @@ class Site:
             parts.append(f'<a href="{E(s["saved_copy"])}">Our saved copy (PDF, {kb:.1f} MB)</a>')
         return '<span class="links">' + "".join(f"<span>{p}</span>" for p in parts) + "</span>"
 
-    def letters(self, m, req, n):
-        vers = req.get("versions", {})
-        intro = md(req.get("intro", ""))
-        email = re.search(r"[\w.+-]+@[\w-]+\.[\w.]+", req.get("intro", ""))
-        tabs, panels = [], []
-        for i, (k, v) in enumerate(sorted(vers.items())):
-            text = re.sub(r"^```\w*\n?|\n?```\s*$", "", v.strip())
-            subj = re.match(r"Subject:\s*(.*)\n+", text)
-            subject, letter_body = (subj[1], text[subj.end():]) if subj else ("Public Information Act request", text)
-            pid = f"{m['slug']}-r{n}-{k}"
-            bcc = self.site.get("contact", "MarylandWatch@proton.me")
-            mailto = "mailto:" + (email[0] if email else "") + "?bcc=" + _q(bcc) + "&subject=" + _q(subject) + "&body=" + _q(letter_body)
-            tabs.append(f'<button role="tab" id="{pid}-tab" aria-controls="{pid}" aria-selected="{str(i==0).lower()}">{k}</button>')
-            panels.append(f"""<div role="tabpanel" id="{pid}" aria-labelledby="{pid}-tab">
-<h4 class="eyebrow">Letter {k}</h4><pre class="letter" id="{pid}-text">Subject: {E(subject)}
+    # ---------- request helpers (public list + letters data) ----------
+    def req_title(self, req):
+        t = re.sub(r"^Request \d+:\s*", "", req.get("title", "")).strip()
+        return re.sub(r"\bLDC\b", "Local Development Council", t)
 
-{E(letter_body)}</pre>
-<div class="btn-row no-print"><button class="btn" type="button" data-copy="{pid}-text">Copy letter</button><span class="copied" aria-live="polite"></span>
-<a class="btn" href="{E(mailto)}">Open in email (BCCs Maryland Watch)</a></div></div>""")
-        return f"""<section class="request" data-letters><h3>{E(req['title'])}</h3>
-<div class="sendto">{intro}</div>
-<p>Send the version that matches the letter in your welcome email. <strong>BCC {E(self.site.get("contact","MarylandWatch@proton.me"))} every time.</strong> The "Open in email" button adds it for you. If you copy the letter, add the BCC yourself.</p>
-<div class="tabs" role="tablist" aria-label="Letter versions" hidden>{''.join(tabs)}</div>
-{''.join(panels)}</section>"""
+    def req_purpose(self, m, req, n):
+        p = PURPOSES.get((m["slug"], n))
+        if p:
+            return p
+        if "approved and signed" in req.get("title", ""):
+            return PURPOSE_SIGNOFF
+        why = re.search(r"^- Why:\s*(.+)$", req.get("intro", ""), re.M)
+        return why[1].split(". ")[0].rstrip(".") + "." if why else ""
 
+    def letters_data(self, m):
+        reqs = []
+        for i, r in enumerate(m.get("requests", [])):
+            intro = r.get("intro", "")
+            to, cc, portal = [], [], ""
+            for line in intro.splitlines():
+                head = line.lstrip("- ").lower()
+                if head.startswith("send to:"):
+                    found = EMAIL.findall(line)
+                    if found:
+                        to.append(found[0])
+                        cc += found[1:]
+                elif head.startswith(("copy (cc):", "also copy (cc):")):
+                    cc += EMAIL.findall(line)
+                elif head.startswith("how:"):
+                    u = re.search(r"(https?://\S+|www\.\S+)", line)
+                    if u:
+                        portal = u[1].rstrip(").,;")
+                        portal = portal if portal.startswith("http") else "https://" + portal
+            if not portal:  # a portal named only on the Send to line (federal FOIA)
+                u = re.search(r"\b(www\.foia\.gov)\b", intro)
+                portal = "https://" + u[1] if u else ""
+            seen, uniq = {t.lower() for t in to}, []
+            for c in cc:
+                if c.lower() not in seen:
+                    seen.add(c.lower())
+                    uniq.append(c)
+            cc = uniq
+            letters = {}
+            for k, v in sorted(r.get("versions", {}).items()):
+                letters[k] = _split_letter(v)
+            reqs.append({"n": i + 1, "title": self.req_title(r), "purpose": self.req_purpose(m, r, i + 1),
+                         "to": to, "cc": cc, "portal": portal, "letters": letters})
+        return {"slug": m["slug"], "mission": m["short_name"], "updated": self.today.isoformat(),
+                "requests": reqs, "follow_up": _split_letter(m.get("follow_up") or "")}
+
+    def write_letters(self, m):
+        p = self.out / "pg-county" / "letters" / f"{m['slug']}.json"
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(self.letters_data(m), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+    # ---------- mission page (tabs) ----------
     def mission(self, m):
         d = days_since(m["open_since"], self.today)
         src = self.sources_index(m)
@@ -221,6 +277,7 @@ class Site:
             if note:
                 how = f'<p class="what"><strong>How we got this number:</strong> {E(note)}</p>'
         who = "".join(f"<li>{E(w['name'])}</li>" for w in m.get("who_can_close", []))
+        standard = "<p>We ask the people involved for their side, and we post it.</p>"
         if m.get("their_side_status") == "not-asked":
             side = "<p>We haven't asked yet. When we do, we'll post the date here, and their answer in full when it comes.</p>"
         else:
@@ -234,15 +291,15 @@ class Site:
             amt = f'<p><strong class="num">{money(r["dollars"])}</strong> {chip(r.get("dollars_label"))}</p>' if r.get("dollars") else ""
             rwho = "".join(f"<li>{E(w)}</li>" for w in r.get("who_can_close", []))
             rts = E(r.get("their_side", ""))
-            rel += (f'<section class="related-gap"><h3>{E(r["title"])}</h3>'
+            rel += (f'<section class="related-gap"><h4>{E(r["title"])}</h4>'
                     f'<p class="meta"><strong class="num">{rd:,}</strong> days open (since {E(r.get("open_since_label") or nice_date(r["open_since"]))})</p>'
                     f'{amt}<p>{E(r.get("what_is_missing",""))}</p>'
                     f'<p><strong>Who can close it:</strong></p><ul class="who">{rwho}</ul>'
                     f'<p><strong>What would fix it:</strong> {E(r.get("fix",""))}</p>'
                     f'<p><strong>Their side:</strong> {rts}</p></section>')
         if rel:
-            rel = f'<h2>More gaps in this mission</h2>{rel}'
-        charged = '<p class="charged">We are asking for the records, not accusing anyone.</p>' if m.get("nobody_charged") else ""
+            rel = f'<h3 id="more-gaps">More gaps in this mission</h3>{rel}'
+        charged = '<p class="charged">We are asking for the records, not accusing anyone.</p>'
         tl = ""
         for e in sorted(m.get("timeline", []), key=lambda e: _sortkey(e["date"]), reverse=True):
             s = src.get(e.get("source"), {})
@@ -255,49 +312,80 @@ class Site:
             note = f'<span class="meta">{E(s["note"])}</span>' if s.get("note") else ""
             rec += f'<li>{chip(s.get("label"))}<span class="title">{E(s["title"])}</span><span class="meta">{E(meta)}</span>{note}{self.source_links(s)}</li>'
         lst = lambda xs: "<ul>" + "".join(f"<li>{E(x)}</li>" for x in xs) + "</ul>" if xs else "<p>None listed.</p>"
+        acc = lambda title, inner: f'<details><summary>{E(title)}</summary>{inner}</details>'
         watch = f"<h3>On our watch list</h3>{lst(m.get('watch_items') or ([m['watch']] if m.get('watch') else []))}" if (m.get("watch_items") or m.get("watch")) else ""
         bl = m.get("benefit_ledger") or {}
         bl_rows = "".join(f"<tr><th scope=row>{E(k)}</th><td>{E(_clean(bl[key]))}</td></tr>" for key, k in
                           [("people_get", "What people get"), ("county_gets", "What the county gets"),
                            ("org_gets", "What the group gets"), ("who_pays", "Who pays")] if bl.get(key))
-        ledger = f'<h2>Who gets what</h2><div class="table-wrap"><table>{bl_rows}</table></div>' if bl_rows else ""
-        reqs = "".join(self.letters(m, r, i + 1) for i, r in enumerate(m.get("requests", [])))
-        follow = re.sub(r"^```\w*\n?|\n?```\s*$", "", (m.get("follow_up") or "").strip())
+        ledger = f'<h3>Who gets what</h3><div class="table-wrap"><table>{bl_rows}</table></div>' if bl_rows else ""
         draft = ' <span class="chip chip-news">Draft</span>' if m.get("_draft") else ""
-        body = f"""<p class="eyebrow">{E(m['short_name'])}</p>
-<div class="status-row"><span class="chip chip-open">Open gap</span>{draft}
-<span><strong class="num" data-open-since="{E(str(m['open_since']))}">{d:,}</strong> days open (since {E(m.get('open_since_label') or nice_date(m['open_since']))})</span></div>
-<h1>{E(m['title'])}</h1>
-<div class="bignum"><div class="amount num"><span class="screen-only" aria-hidden="true" data-countup="{m['dollars']}" data-cents="{cents}">{money(m['dollars'])}</span><span class="print-only">{money(m['dollars'])}</span><span class="sr-only">{money(m['dollars'])}</span></div>
-<p>{chip(m['dollars_label'])}</p>{how}</div>
-<h2>What's missing</h2><p class="lead">{E(m['what_is_missing'])}</p>
+        since = E(m.get('open_since_label') or nice_date(m['open_since']))
+        src_line = ("Our math. See How we got this number under Money." if m["dollars_label"] == "our-math"
+                    else "From the official records listed under Receipts.")
+        amount = (f'<span class="screen-only" aria-hidden="true" data-countup="{m["dollars"]}" data-cents="{cents}">{money(m["dollars"])}</span>'
+                  f'<span class="print-only">{money(m["dollars"])}</span><span class="sr-only">{money(m["dollars"])}</span>')
+        nrel = len(m.get("related", []))
+        more = (f'<a class="stat stat-link" href="#money" data-tab-link="money"><span class="stat-num num">{nrel}</span>'
+                f'<span class="stat-label">more {"gap" if nrel == 1 else "gaps"} in this mission</span></a>') if nrel else ""
+        stats = f"""<div class="stats">
+<div class="stat stat-money"><span class="stat-num amount num">{amount}</span>{chip(m['dollars_label'])}<span class="stat-src">{E(src_line)}</span></div>
+<div class="stat"><span class="stat-num num" data-open-since="{E(str(m['open_since']))}">{d:,}</span><span class="stat-label">days open, since {since}</span></div>
+{more}</div>"""
+        tabs = [("story", "Story"), ("money", "Money"), ("receipts", "Receipts"), ("their-side", "Their side")]
+        tablist = "".join(f'<button type="button" role="tab" id="tab-{k}" aria-controls="{k}" aria-selected="false" tabindex="-1">{E(t)}</button>' for k, t in tabs)
+        story = f"""<h2 class="panel-h">Story</h2>
+<h3>What's missing</h3><p class="lead">{E(m['what_is_missing'])}</p>
 {self.affects(m)}
 <h3>Who can close it</h3><ul class="who">{who}</ul>
 <h3>What would fix it</h3><p>{E(m.get('fix',''))}</p>
 <h3>The rule</h3><p>{E(m.get('legal_power',''))}</p>
-<section class="their-side"><h2>Their side</h2>{side}</section>
-{charged}
-{rel}
-<h2>Timeline</h2><ol class="timeline">{tl}</ol>
-<h2>What we already checked</h2>{lst(m.get('checked'))}
-<h2>What is still missing</h2>{lst(m.get('missing'))}
-<h2>What would close this gap</h2>{lst(m.get('would_close'))}
-<p>A gap closes only when the paperwork is in hand. A promise doesn't close it.</p>{watch}
+{acc("What we already checked", lst(m.get('checked')))}
+{acc("What is still missing", lst(m.get('missing')))}
+{acc("What would close this gap", lst(m.get('would_close')) + "<p>A gap closes only when the paperwork is in hand. A promise doesn't close it.</p>")}
+{watch}"""
+        money_p = f"""<h2 class="panel-h">Money</h2>
+<div class="bignum"><div class="amount num">{amount}</div><p>{chip(m['dollars_label'])}</p>{how}</div>
 {self.at_stake(m)}
 {ledger}
-<h2>Receipts</h2><ul class="receipts">{rec}</ul>
-<h2 id="help">How to help on this mission</h2>
-<div class="box">{md(m.get('steps',''))}</div>
-{reqs}
-<section class="request"><h3>Day 31: follow-up letter if you get no answer</h3><p>Reply to your original email so the agency sees the first request, and BCC {E(self.site.get("contact","MarylandWatch@proton.me"))}.</p><pre class="letter">{E(follow)}</pre></section>
-{self.join_band('Take this mission')}"""
+{rel}"""
+        receipts = f"""<h2 class="panel-h">Receipts</h2>
+<h3>Timeline</h3><ol class="timeline">{tl}</ol>
+<h3>Receipts</h3><ul class="receipts">{rec}</ul>"""
+        their = f"""<h2 class="panel-h">Their side</h2>
+<section class="their-side">{side}</section>
+{standard}"""
+        panels = "".join(f'<section class="mpanel" role="tabpanel" id="{k}" aria-labelledby="tab-{k}">{body}</section>'
+                         for (k, _), body in zip(tabs, [story, money_p, receipts, their]))
+        reqlist = "".join(f'<li><strong>{E(self.req_title(r))}</strong><br>{E(self.req_purpose(m, r, i + 1))}</li>'
+                          for i, r in enumerate(m.get("requests", [])))
+        works = f"""<section class="how-works"><h2 id="how">How this mission works</h2>
+<ol class="steps3">
+<li><strong>Read this page.</strong> Start with the Story tab. It takes about 10 minutes.</li>
+<li><strong>Take the mission.</strong> Tap Take this mission and sign up. We email you within 2 days.</li>
+<li><strong>Send your letters from your private mission page.</strong> Each letter has its own button. One tap opens your email with everything filled in.</li>
+</ol>
+<h3>The records we are asking for</h3><ol class="reqlist">{reqlist}</ol></section>
+<div class="take-bar no-print"><a class="btn btn-gold" href="{E(self.site['join_url'])}">Take this mission</a></div>"""
+        body = f"""<div class="mission" data-mtabs>
+<p class="eyebrow">{E(m['short_name'])}</p>
+<div class="status-row"><span class="chip chip-open">Open gap</span>{draft}
+<span><strong class="num" data-open-since="{E(str(m['open_since']))}">{d:,}</strong> days open (since {since})</span></div>
+<h1>{E(m['title'])}</h1>
+{stats}
+{charged}
+<div class="mtabs" role="tablist" aria-label="Mission sections" hidden>{tablist}</div>
+{panels}
+</div>
+{works}"""
         self.write(m["path"], self.layout(m["path"], m["short_name"], body, m.get("last_checked"), m["title"]))
+        self.write_letters(m)
 
     def affects(self, m):
         im = m.get("impact") or {}
         if not im.get("affects"):
             return ""
-        return "<h2>Who it affects</h2><ul>" + "".join(f"<li>{E(x)}</li>" for x in im["affects"]) + "</ul>"
+        return "<h3>Who it affects</h3><ul>" + "".join(f"<li>{E(x)}</li>" for x in im["affects"]) + "</ul>"
 
     def at_stake(self, m):
         im = m.get("impact") or {}
@@ -366,11 +454,6 @@ class Site:
             (self.out / ".nojekyll").write_text("")
             (self.out / "robots.txt").write_text("User-agent: *\nAllow: /\n")
         print(f"Built {len(self.missions)} mission(s) into {self.out}")
-
-
-def _q(s):
-    from urllib.parse import quote
-    return quote(s, safe="")
 
 
 def _clean(s):

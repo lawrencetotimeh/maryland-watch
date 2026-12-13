@@ -160,3 +160,51 @@ th{border-bottom:2px solid var(--ink)}
   .qr svg{width:1.1in;height:1.1in}
   .mw-footer{background:#fff}
 }
+
+/* Home card quick chips */
+.card .quick{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 0}
+.chip-money{background:var(--ink);color:var(--md-gold)}
+.chip-days{background:var(--white);color:var(--ink)}
+
+/* Mission page v2: stat cards, tabs, how it works, take bar */
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:1rem 0}
+.stat{border:2px solid var(--ink);padding:.75rem;display:flex;flex-direction:column;gap:.3rem;background:var(--white);color:var(--ink);text-decoration:none}
+.stat-money{grid-column:1/-1;border-top:6px solid var(--md-gold)}
+.stat-num{font-family:var(--display);font-size:2rem;line-height:1}
+.stat-money .stat-num{font-size:2.6rem}
+.stat-label{font-size:.85rem;font-weight:700}
+.stat-src{font-size:.8rem;color:var(--muted)}
+.stat-money .chip{align-self:flex-start}
+a.stat-link:hover{background:var(--panel);color:var(--ink)}
+@media (min-width:641px){.stats{grid-template-columns:2fr 1fr 1fr}.stat-money{grid-column:auto}}
+.mtabs{position:sticky;top:0;z-index:5;background:var(--white);display:grid;grid-template-columns:repeat(4,1fr);gap:.3rem;padding:.5rem 0;margin:1.25rem 0 0;border-bottom:2px solid var(--ink)}
+.mtabs[hidden]{display:none}
+.mtabs [role=tab]{font:inherit;font-weight:800;font-size:.8rem;line-height:1.1;min-height:48px;padding:.3rem .25rem;border:2px solid var(--ink);background:var(--white);color:var(--ink);cursor:pointer}
+.mtabs [role=tab][aria-selected=true]{background:var(--ink);color:var(--md-gold)}
+@media (min-width:641px){.mtabs [role=tab]{font-size:.9rem}}
+.mpanel{scroll-margin-top:4.5rem;outline:none}
+.js-tabs .panel-h{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0;padding:0;border:0}
+.mpanel>h3:first-of-type{margin-top:1.25rem}
+.related-gap{border-top:1px solid var(--border);padding:.5rem 0}
+.related-gap h4{font-size:1rem;margin:.75rem 0 .35rem}
+.how-works{border:2px solid var(--ink);border-top:10px solid var(--md-red);padding:0 1rem 1rem;margin:2rem 0 1rem}
+.how-works h2{border:0;margin-top:1rem;padding-top:0}
+.steps3 li,.reqlist li{margin:.6rem 0}
+.btn-gold{background:var(--md-gold);border-color:var(--ink);color:var(--ink)}
+.btn-gold:hover{background:#d49b00;color:var(--ink)}
+.take-bar{margin:1rem 0}
+@media (max-width:640px){
+  .take-bar{position:fixed;left:0;right:0;bottom:0;z-index:10;margin:0;background:var(--ink);padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom))}
+  .take-bar .btn{display:block;width:100%;text-align:center}
+  body.has-take-bar{padding-bottom:5.25rem}
+}
+@media print{
+  .mtabs,.take-bar{display:none!important}
+  .mpanel,.mpanel[hidden]{display:block!important}
+  .js-tabs .panel-h{position:static;width:auto;height:auto;overflow:visible;clip:auto;white-space:normal}
+  .stats{grid-template-columns:2fr 1fr 1fr}.stat-money{grid-column:auto}
+  .stat{break-inside:avoid}
+  body.has-take-bar{padding-bottom:0}
+}
+.stats .stat:nth-child(2):last-child{grid-column:1/-1}
+@media (min-width:641px){.stats:has(.stat:nth-child(2):last-child){grid-template-columns:2fr 1fr}.stats .stat:nth-child(2):last-child{grid-column:auto}}
