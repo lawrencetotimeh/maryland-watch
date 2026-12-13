@@ -266,6 +266,14 @@ class Site:
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps(self.letters_data(m), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
+    def take_url(self, m):
+        """Sign-up form with this mission already ticked (Google Forms pre-fill)."""
+        field = self.site.get("join_mission_field")
+        if not field:
+            return self.site["join_url"]
+        from urllib.parse import quote
+        return f'{self.site["join_url"]}?usp=pp_url&{field}={quote(m["short_name"])}'
+
     # ---------- mission page (tabs) ----------
     def mission(self, m):
         d = days_since(m["open_since"], self.today)
@@ -366,7 +374,7 @@ class Site:
 <li><strong>Send your letters from your private mission page.</strong> Each letter has its own button. One tap opens your email with everything filled in.</li>
 </ol>
 <h3>The records we are asking for</h3><ol class="reqlist">{reqlist}</ol></section>
-<div class="take-bar no-print"><a class="btn btn-gold" href="{E(self.site['join_url'])}">Take this mission</a></div>"""
+<div class="take-bar no-print"><a class="btn btn-gold" href="{E(self.take_url(m))}">Take this mission</a></div>"""
         body = f"""<div class="mission" data-mtabs>
 <p class="eyebrow">{E(m['short_name'])}</p>
 <div class="status-row"><span class="chip chip-open">Open gap</span>{draft}

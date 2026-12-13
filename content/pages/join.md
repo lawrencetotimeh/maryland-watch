@@ -22,10 +22,10 @@ Your request, and your name on it, may become public. On our site, you choose ho
 ## How it works
 
 1. **Take a mission.** Fill out the short sign-up form and pick a mission.
-2. **Get your letter.** We email you to confirm the mission is yours and give you your letter: A, B, C, D or E. Up to 5 people work each mission. Wait for this email before you send anything.
-3. **Send your requests and BCC us.** Send your version of each records request in your own name. Put MarylandWatch@proton.me in the BCC line every time. That's how we confirm it went out and the day the 30-day clock started. The "Open in email" button on each mission page adds the BCC for you.
-4. **Day 10.** Forward us any delay notice. If nothing came, tell us.
-5. **Day 31.** No answer? Send the follow-up letter, and BCC us. Still nothing by day 45? Contact the Ombudsman, and BCC us on that too.
+2. **Get your welcome email.** Within 2 days, we email you to confirm the mission is yours. It links your private mission page, where your letters are. Up to 5 people work each mission. Wait for this email before you send anything.
+3. **Send your requests and BCC us.** Send each records request in your own name. Put MarylandWatch@proton.me in the BCC line every time. That's how we confirm it went out and the day the 30-day clock started. Each letter on your private mission page has a button that opens your email with the letter and the BCC filled in.
+4. **Day 10.** Forward us any delay notice.
+5. **Day 31.** No answer? Reply to your first email with the follow-up letter from your private mission page, and keep the BCC. Still nothing by day 45? Contact the Ombudsman, and BCC us on that too.
 6. **Send us what comes back.** Forward every reply and file exactly as you got it.
 7. **We check it and update the page,** with the date.
 
