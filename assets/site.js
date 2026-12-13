@@ -76,6 +76,9 @@
     if (start >= 0) setTimeout(function () { window.scrollTo(0, window.scrollY + panels[start].getBoundingClientRect().top - list.offsetHeight - 8); }, 0);
   });
 
+  // Story sections ship open so no-JS readers and print see everything; with JS they start closed.
+  document.querySelectorAll("details[data-start-closed]").forEach(function (d) { d.open = false; });
+
   // Pinned "Take this mission" bar: keep page content clear of it.
   if (document.querySelector(".take-bar")) document.body.classList.add("has-take-bar");
 

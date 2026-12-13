@@ -63,6 +63,9 @@ def qr_svg(url):
     return s
 
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+HOLD = {  # requests kept off the letters data until the contact is confirmed; the public page shows this line instead
+    ("damascus-house", 3): "Hold this one. We are confirming who handles records requests at this office.",
+}
 PURPOSE_SIGNOFF = "Asks for the records that show who approved and released each payment."
 PURPOSES = {  # one plain line per request, shown on the public page and sent with the letters data
     ("edward-charles-foundation", 1): "Asks for the foundation's accounting, any money it returned, and the scope and due date of the county audit.",
@@ -228,6 +231,8 @@ class Site:
     def letters_data(self, m):
         reqs = []
         for i, r in enumerate(m.get("requests", [])):
+            if (m["slug"], i + 1) in HOLD:
+                continue  # numbers stay the same as on the public page
             intro = r.get("intro", "")
             to, cc, portal = [], [], ""
             for line in intro.splitlines():
@@ -320,7 +325,7 @@ class Site:
             note = f'<span class="meta">{E(s["note"])}</span>' if s.get("note") else ""
             rec += f'<li>{chip(s.get("label"))}<span class="title">{E(s["title"])}</span><span class="meta">{E(meta)}</span>{note}{self.source_links(s)}</li>'
         lst = lambda xs: "<ul>" + "".join(f"<li>{E(x)}</li>" for x in xs) + "</ul>" if xs else "<p>None listed.</p>"
-        acc = lambda title, inner: f'<details><summary>{E(title)}</summary>{inner}</details>'
+        acc = lambda title, inner: f'<details open data-start-closed><summary>{E(title)}</summary>{inner}</details>' if inner else ""
         watch = f"<h3>On our watch list</h3>{lst(m.get('watch_items') or ([m['watch']] if m.get('watch') else []))}" if (m.get("watch_items") or m.get("watch")) else ""
         bl = m.get("benefit_ledger") or {}
         bl_rows = "".join(f"<tr><th scope=row>{E(k)}</th><td>{E(_clean(bl[key]))}</td></tr>" for key, k in
@@ -344,10 +349,10 @@ class Site:
         tablist = "".join(f'<button type="button" role="tab" id="tab-{k}" aria-controls="{k}" aria-selected="false" tabindex="-1">{E(t)}</button>' for k, t in tabs)
         story = f"""<h2 class="panel-h">Story</h2>
 <h3>What's missing</h3><p class="lead">{E(m['what_is_missing'])}</p>
-{self.affects(m)}
-<h3>Who can close it</h3><ul class="who">{who}</ul>
-<h3>What would fix it</h3><p>{E(m.get('fix',''))}</p>
-<h3>The rule</h3><p>{E(m.get('legal_power',''))}</p>
+{acc("Who it affects", self.affects(m))}
+{acc("Who can close it", f'<ul class="who">{who}</ul>' if who else "")}
+{acc("What would fix it", f"<p>{E(m['fix'])}</p>" if m.get('fix') else "")}
+{acc("The rule", f"<p>{E(m['legal_power'])}</p>" if m.get('legal_power') else "")}
 {acc("What we already checked", lst(m.get('checked')))}
 {acc("What is still missing", lst(m.get('missing')))}
 {acc("What would close this gap", lst(m.get('would_close')) + "<p>A gap closes only when the paperwork is in hand. A promise doesn't close it.</p>")}
@@ -365,15 +370,16 @@ class Site:
 {standard}"""
         panels = "".join(f'<section class="mpanel" role="tabpanel" id="{k}" aria-labelledby="tab-{k}">{body}</section>'
                          for (k, _), body in zip(tabs, [story, money_p, receipts, their]))
-        reqlist = "".join(f'<li><strong>{E(self.req_title(r))}</strong><br>{E(self.req_purpose(m, r, i + 1))}</li>'
+        reqlist = "".join(f'<li><strong>{E(self.req_title(r))}</strong><br>{E(self.req_purpose(m, r, i + 1))}'
+                          + (f'<br><span class="hold">{E(HOLD[(m["slug"], i + 1)])}</span>' if (m["slug"], i + 1) in HOLD else "") + '</li>'
                           for i, r in enumerate(m.get("requests", [])))
-        works = f"""<section class="how-works"><h2 id="how">How this mission works</h2>
-<ol class="steps3">
-<li><strong>Read this page.</strong> Start with the Story tab. It takes about 10 minutes.</li>
-<li><strong>Take the mission.</strong> Tap Take this mission and sign up. We email you within 2 days.</li>
-<li><strong>Send your letters from your private mission page.</strong> Each letter has its own button. One tap opens your email with everything filled in.</li>
-</ol>
-<h3>The records we are asking for</h3><ol class="reqlist">{reqlist}</ol></section>
+        strip = f"""<section class="steps-strip" aria-labelledby="how-h"><h2 id="how-h">How this mission works</h2>
+<ol>
+<li><strong>Read this page.</strong> Start with the Story tab.</li>
+<li><strong>Take the mission.</strong> We email you within 2 days.</li>
+<li><strong>Send from your private page.</strong> One tap per letter.</li>
+</ol></section>"""
+        works = f"""<section class="how-works"><h2 id="how">The records we are asking for</h2><ol class="reqlist">{reqlist}</ol></section>
 <div class="take-bar no-print"><a class="btn btn-gold" href="{E(self.take_url(m))}">Take this mission</a></div>"""
         body = f"""<div class="mission" data-mtabs>
 <p class="eyebrow">{E(m['short_name'])}</p>
@@ -381,6 +387,7 @@ class Site:
 <span><strong class="num" data-open-since="{E(str(m['open_since']))}">{d:,}</strong> days open (since {since})</span></div>
 <h1>{E(m['title'])}</h1>
 {stats}
+{strip}
 {charged}
 <div class="mtabs" role="tablist" aria-label="Mission sections" hidden>{tablist}</div>
 {panels}
@@ -393,7 +400,7 @@ class Site:
         im = m.get("impact") or {}
         if not im.get("affects"):
             return ""
-        return "<h3>Who it affects</h3><ul>" + "".join(f"<li>{E(x)}</li>" for x in im["affects"]) + "</ul>"
+        return "<ul>" + "".join(f"<li>{E(x)}</li>" for x in im["affects"]) + "</ul>"
 
     def at_stake(self, m):
         im = m.get("impact") or {}
