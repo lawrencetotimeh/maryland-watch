@@ -226,7 +226,7 @@ class Site:
         if "approved and signed" in req.get("title", ""):
             return PURPOSE_SIGNOFF
         why = re.search(r"^- Why:\s*(.+)$", req.get("intro", ""), re.M)
-        return why[1].split(". ")[0].rstrip(".") + "." if why else ""
+        return why[1].strip() if why else ""
 
     def letters_data(self, m):
         reqs = []
@@ -249,6 +249,10 @@ class Site:
                     if u:
                         portal = u[1].rstrip(").,;")
                         portal = portal if portal.startswith("http") else "https://" + portal
+            how = re.search(r"^- How:\s*(.+)$", intro, re.M)
+            portal_only = bool(how and portal and "email" not in how[1].lower())
+            if portal_only:  # filed only through an online form; any address on the Send to line is for questions
+                to, cc = [], []
             if not portal:  # a portal named only on the Send to line (federal FOIA)
                 u = re.search(r"\b(www\.foia\.gov)\b", intro)
                 portal = "https://" + u[1] if u else ""
@@ -261,8 +265,11 @@ class Site:
             letters = {}
             for k, v in sorted(r.get("versions", {}).items()):
                 letters[k] = _split_letter(v)
-            reqs.append({"n": i + 1, "title": self.req_title(r), "purpose": self.req_purpose(m, r, i + 1),
-                         "to": to, "cc": cc, "portal": portal, "letters": letters})
+            req = {"n": i + 1, "title": self.req_title(r), "purpose": self.req_purpose(m, r, i + 1),
+                   "to": to, "cc": cc, "portal": portal, "letters": letters}
+            if portal_only:
+                req["send_by"] = "portal"
+            reqs.append(req)
         return {"slug": m["slug"], "mission": m["short_name"], "updated": self.today.isoformat(),
                 "requests": reqs, "follow_up": _split_letter(m.get("follow_up") or "")}
 
